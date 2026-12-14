@@ -604,7 +604,7 @@ OBRAS.update({
  'pasquinadas': ('Fialho de Almeida', 'Pasquinadas', 1890, 'archive.org: pasquinadasjorna00almeuoft (ed. 1904)'),
  'pescadores': ('Raul Brandão', 'Os pescadores', 1923, 'archive.org: os-pescadores-neolivros'),
  'presidente': ('Monteiro Lobato', 'O presidente negro', 1926, 'archive.org: o-choque-das-racas'),
- 'diarioexercito': ('Visconde de Taunay', 'Diario do exercito (Campanha do Paraguay)', 1870, 'archive.org: campanhadoparagu00taun (Typographia Nacional, 1870) + diario-do-exercito (ed. 1958)'),
+ 'diarioexercito': ('Visconde de Taunay', 'Diario do exercito (Campanha do Paraguay)', 1870, 'archive.org: campanhadoparagu00taun (Typographia Nacional, 1870) + archive.org: diario-do-exercito (ed. 1958)'),
  'homemcelebre': ('Machado de Assis', 'Um homem célebre', 1888, 'pt.wikisource: Um homem célebre + archive.org: contos-de-machado-de-assis'),
  'asemana': ('Machado de Assis', 'A semana (crônicas)', 1894, 'archive.org: aSemanaMachado (Nova Aguilar, 1994)'),
  'luva': ('Machado de Assis', 'Hoje avental, amanhã luva', 1860, 'archive.org: aventalLuva'),
