@@ -588,3 +588,5 @@ R += [
  ('23:57', 'p_mccarthy_onde_os_velhos_nao_', 'Wells diz a hora, onze e cinquenta e sete, e acha que ainda lhe restam três minutos pelo calendário da velha.', 'onze e cinquenta e sete', '❓'),
  ('23:59', 'p_mccarthy_onde_os_velhos_nao_', 'Chigurh recolhe a cápsula do tapete, guarda no bolso e olha o relógio: falta um minuto para o novo dia.', 'falta um minuto para o novo dia', '❓'),
 ]
+OBRAS['copperfield'] = ("Charles Dickens", "David Copperfield", 1850, "David-Copperfield_766")
+C += [("00:00","copperfield","Para começar minha vida pelo começo, registro que nasci (pelo que me contaram e acredito) numa sexta-feira, à meia-noite. Notou-se que o relógio começou a bater e eu comecei a chorar ao mesmo tempo.","à meia-noite","To begin my life with the beginning of my life, I record that I was born (as I have been informed and believe) on a Friday, at twelve o’clock at night. It was remarked that the clock began to strike, and I began to cry, simultaneously.")]
