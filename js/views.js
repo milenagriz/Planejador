@@ -63,6 +63,7 @@ function vHoje() {
     '<h1 class="goth dayname">Hoje</h1>' +
     '<p class="small muted">' + esc(moonName(moonAge(k))) + ' · ' + moonIllum(moonAge(k)) + '% iluminada</p>' +
     '<div class="progress" role="img" aria-label="' + feitas + ' de ' + ts.length + ' tarefas feitas">' + prog + '</div></header>' +
+    '<section class="card" id="hora-citacao" aria-live="off">' + blocoHora() + '</section>' +
     (ehPreguica(k) ? '<p class="card it">Hoje é o seu dia do direito à preguiça. As tarefas que se repetem não aparecem.</p>' : '') +
     '<section class="card" style="flex-direction:row;align-items:center">' + (flor.img ? '<img src="' + flor.img + '" alt="" width="64" height="64" style="object-fit:contain;flex:none">' : '<span class="mk m-daisyband" style="width:64px;height:40px;background:var(--label);flex:none" aria-hidden="true"></span>') +
     '<div class="grow"><p class="label">Flor do dia</p><p class="fed" style="font-size:21px">' + esc(flor.nome) + '</p><p class="small muted it">' + esc(flor.cien) + '</p><p class="it">' + esc(flor.sentido) + '</p><p class="small muted">' + esc(flor.origem) + (flor.nota ? ' · ' + esc(flor.nota) : '') + '</p></div></section>' +
@@ -132,6 +133,16 @@ function ceuDaSemana(seg) {
   return ev.length ? ev.join('; ') + '.' : moonName(moonAge(seg)) + ' toda a semana.';
 }
 
+
+// ---------- RELÓGIO LITERÁRIO ----------
+function blocoHora() {
+  const d = new Date(), c = citacaoAgora(d);
+  const i = c.t.indexOf(c.d);
+  const txt = i < 0 ? esc(c.t) : esc(c.t.slice(0, i)) + '<strong class="accent">' + esc(c.d) + '</strong>' + esc(c.t.slice(i + c.d.length));
+  return '<p class="label row between"><span>Que horas são</span><span class="fed" style="font-size:15px;letter-spacing:0">' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + '</span></p>' +
+    '<blockquote class="it" style="margin:0;font-size:18px;line-height:1.4">“' + txt + '”</blockquote>' +
+    '<p class="small muted">' + esc(c.autor + ', ' + c.obra + ' (' + c.ano + ')') + (c.tr ? ' · tradução nossa' : '') + '</p>';
+}
 // ---------- MÊS ----------
 function vMes(ano, mes, sel) {
   const n = new Date(ano, mes + 1, 0).getDate(), first = new Date(ano, mes, 1).getDay();

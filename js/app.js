@@ -236,6 +236,11 @@ document.addEventListener('change', async (ev) => {
 });
 
 window.addEventListener('hashchange', rotear);
+// Relógio literário: troca a citação quando o minuto muda.
+let ultimoMinuto = '';
+const atualizarHora = () => { const el = document.getElementById('hora-citacao'); const m = new Date().toTimeString().slice(0, 5); if (el && m !== ultimoMinuto) { ultimoMinuto = m; el.innerHTML = blocoHora(); } };
+setInterval(atualizarHora, 15000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') atualizarHora(); });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salvar(true); });
 window.addEventListener('pagehide', () => salvar(true));
 
