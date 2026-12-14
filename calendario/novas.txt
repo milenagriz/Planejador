@@ -1,0 +1,301 @@
+# n|nome|cien|familia|orig|meses|status|fontes|visual|significado_en|fonte_sig
+1|Ipê-roxo-de-sete-folhas|Handroanthus heptaphyllus|Bignoniaceae|PR|abr-set|?|C|trombetas rosa-lilás em galho nu||
+2|Ipê-amarelo-miúdo|Handroanthus chrysotrichus|Bignoniaceae|PR|jul-out|ok|C; MB|trombetas amarelas, cálice ferrugíneo||
+3|Capororocão|Myrsine umbellata|Primulaceae|PR|mai-ago|?|C|florzinhas creme coladas aos ramos||
+4|Louro-branco|Bastardiopsis densiflora|Malvaceae|PR|jun-ago|?|C|panículas brancas miúdas||
+5|Cafezeiro-do-mato|Casearia sylvestris|Salicaceae|PR|jun-nov|?|C|tufos verde-creme nas axilas das folhas||
+6|Vassourão-branco|Piptocarpha angustifolia|Asteraceae|PR|ago-dez|div|C; CI|capítulos creme, folhas prateadas no verso||
+7|Vassourão-preto|Vernonanthura discolor|Asteraceae|PR|set-nov|?|CI|panículas lilás-claro||
+8|Cambará|Gochnatia polymorpha|Asteraceae|PR|dez-abr|div|C; CI|capítulos brancos perfumados||
+9|Açoita-cavalo|Luehea divaricata|Malvaceae|PR|dez-abr|?|C|flores rosa-claro de cinco pétalas||
+10|Pau-cigarra|Senna multijuga|Fabaceae|PR|dez-abr|?|C|cachos amarelo-vivo, folhas pinadas||
+11|Pau-jacaré|Piptadenia gonoacantha|Fabaceae|PR|set-jan|?|C|espigas bege, tronco com cristas||
+12|Carvalho-brasileiro|Roupala brasiliensis|Proteaceae|PR|nov-fev|?|C|racemos brancos, ramos ferrugíneos||
+13|Embaúba|Cecropia pachystachya|Urticaceae|PR|jul-abr|?|C|espigas digitadas, folha palmada prateada||
+14|Mulungu-do-litoral|Erythrina speciosa|Fabaceae|BR|jun-set|?|NV (Viveiro Mudar, SC)|cachos vermelhos em galho nu||
+15|Tarumã|Vitex megapotamica|Lamiaceae|PR|out-nov|?|DM|flores lilás, frutos negros||
+16|Canela-amarela|Nectandra leucantha|Lauraceae|PR|mai|?|DM|panículas brancas, folhas lustrosas||
+17|Canela-preta|Nectandra membranacea|Lauraceae|PR|nov|?|DM|estrelinhas brancas em panícula||
+18|Guaricica|Vochysia bifalcata|Vochysiaceae|PR|out-mar|div|DM|espigas amarelo-vivo||
+19|Angico-vermelho|Parapiptadenia rigida|Fabaceae|PR|out-fev|?|UEM|espigas creme, folhas bipinadas||
+20|Sapuva|Machaerium stipitatum|Fabaceae|PR|mar-abr|?|UEM|panículas brancas, vagem alada||
+21|Canela-guaicá|Ocotea puberula|Lauraceae|PR|jun-ago|?|AC|panículas amarelo-esverdeadas||
+22|Imbuia|Ocotea porosa|Lauraceae|PR|set-nov|?|AC|flores amareladas miúdas, folhas lustrosas||
+23|Aroeira-vermelha|Schinus terebinthifolia|Anacardiaceae|PR|set-jan|?|AC|cachos brancos e frutinhos vermelhos|Schinus: Religious enthusiasm|G
+24|Aroeira-salsa|Schinus molle|Anacardiaceae|BR|set-nov|?|AC|folhagem pendente fina, cachos creme|Schinus: Religious enthusiasm|G
+25|Bugreiro|Lithraea brasiliensis|Anacardiaceae|PR|set-nov|?|AC|panículas branco-esverdeadas||
+26|Timbaúva|Enterolobium contortisiliquum|Fabaceae|PR|set-nov|?|AC|pompons brancos e vagem em forma de orelha||
+27|Sibipiruna|Cenostigma pluviosum|Fabaceae|BR|set-nov|?|AC|cachos eretos amarelos||
+28|Pau-brasil|Paubrasilia echinata|Fabaceae|BR|set-out|?|AC|flores amarelas com mancha vermelha, ramos com acúleos||
+29|Caroba|Jacaranda puberula|Bignoniaceae|PR|set-nov|?|AC|sinos azul-violeta||
+30|Ipê-tabaco|Handroanthus ochraceus|Bignoniaceae|BR|jul-set|?|AC|trombetas amarelas, folha felpuda||
+31|Ipê-verde|Cybistax antisyphilitica|Bignoniaceae|BR|set-nov|?|AC|sinos verde-claros||
+32|Dedaleiro|Lafoensia pacari|Lythraceae|BR|jul-set|?|IMP; AC|flor branca de estames longos||
+33|Guatambu|Balfourodendron riedelianum|Rutaceae|PR|out-dez|?|AC|panículas brancas, fruto alado||
+34|Cedro-rosa|Cedrela fissilis|Meliaceae|PR|set-nov|?|AC|panículas creme, folhas compostas||
+35|Canjerana|Cabralea canjerana|Meliaceae|PR|ago-out|?|AC|flores creme e frutos vermelhos||
+36|Angico-branco|Anadenanthera colubrina|Fabaceae|BR|set-nov|?|AC|pompons brancos||
+37|Ingá-feijão|Inga marginata|Fabaceae|PR|set-jan|?|AC|pompons de estames brancos, vagem verde||
+38|Pau-de-leite|Sapium glandulosum|Euphorbiaceae|PR|set-dez|?|AC|espigas amarelo-esverdeadas||
+39|Branquilho|Gymnanthes klotzschiana|Euphorbiaceae|PR|set-dez|?|AC|espigas amarelas finas||
+40|Murta-do-mato|Blepharocalyx salicifolius|Myrtaceae|PR|out-dez|?|AC|flores brancas de estames, folhas estreitas||
+41|Goiaba-serrana|Acca sellowiana|Myrtaceae|PR|out-dez|?|AC|pétalas carnudas e estames vermelhos||
+42|Araçá|Psidium cattleyanum|Myrtaceae|PR|set-dez|?|AC|flor branca e fruto vermelho||
+43|Uvaia|Eugenia pyriformis|Myrtaceae|PR|ago-set|?|AC|flores brancas e fruto amarelo aveludado||
+44|Grumixama|Eugenia brasiliensis|Myrtaceae|BR|set-out|?|AC|flor branca e fruto roxo||
+45|Sete-capotes|Campomanesia guazumifolia|Myrtaceae|PR|set-nov|?|AC|flores brancas grandes||
+46|Goiabeira|Psidium guajava|Myrtaceae|BR|set-dez|?|AC|flor branca de estames e goiaba||
+47|Jerivá|Syagrus romanzoffiana|Arecaceae|PR|set-mar|?|Embrapa Pelotas (RS)|cacho creme em espata lenhosa|Palm: Victory|G
+48|Butiá-da-serra|Butia eriospatha|Arecaceae|PR|set-dez|?|AC|cacho amarelado, folhas arqueadas|Palm: Victory|G
+49|Palmito-juçara|Euterpe edulis|Arecaceae|PR|set-dez|?|AC|cachos brancos sob a copa|Palm: Victory|G
+50|Espinho-de-são-joão|Berberis laurina|Berberidaceae|PR|ago-out|?|AC|cachos amarelos e espinhos|Barberry: Sourness of temper|G
+51|Pata-de-vaca-roxa|Bauhinia variegata|Fabaceae|EX|jun-set|?|AC|flores rosa-orquídea, folha bilobada||
+52|Unha-de-vaca-de-hong-kong|Bauhinia × blakeana|Fabaceae|EX|abr-jul|?|AC|flores magenta grandes, folha bilobada||
+53|Flamboyant|Delonix regia|Fabaceae|EX|nov-jan|?|AC|flores vermelho-fogo, folhas plumosas||
+54|Cássia-imperial|Cassia fistula|Fabaceae|EX|nov-jan|?|AC|cachos pendentes amarelos e vagem cilíndrica||
+55|Fedegoso|Senna macranthera|Fabaceae|BR|dez-abr|?|AC|flores amarelas grandes||
+56|Cássia-do-nordeste|Senna spectabilis|Fabaceae|BR|fev-abr|?|AC|panículas amarelas eretas||
+57|Quaresmeira-roxa|Pleroma granulosum|Melastomataceae|BR|fev-abr,jun-ago|?|AC|flores roxas de cinco pétalas, folhas nervuradas||
+58|Manacá-da-serra|Pleroma mutabile|Melastomataceae|PR|dez-mar,jun-ago|div|NV (várias)|flores que passam de branco a roxo||
+59|Espatódea|Spathodea campanulata|Bignoniaceae|EX|jun-set|?|AC|taças laranja-vermelhas||
+60|Grevílea|Grevillea robusta|Proteaceae|EX|set-nov|?|AC|escovas laranja-douradas, folhas rendadas||
+61|Escova-de-garrafa|Callistemon viminalis|Myrtaceae|EX|set-nov,mar|?|AC|escovas vermelhas pendentes||
+62|Acácia-negra|Acacia mearnsii|Fabaceae|EX|out-dez|?|AC|pompons creme, folhas bipinadas|Acacia: Friendship|G
+63|Acácia-trinervis|Acacia longifolia|Fabaceae|EX|jul-set|?|AC|espigas amarelo-limão|Acacia, Yellow: Secret love|G
+64|Magnólia-lírio|Magnolia liliiflora|Magnoliaceae|EX|jul-set|?|AC|taças púrpura em galho nu|Magnolia: Love of nature|G*
+65|Magnólia-branca|Magnolia grandiflora|Magnoliaceae|EX|nov-jan|?|AC|flor branca enorme, folhas de couro|Magnolia, Laurel-leaved: Dignity|G*
+66|Astrapeia|Dombeya wallichii|Malvaceae|EX|jun-ago|?|AC|bolas rosas pendentes||
+67|Nespereira|Eriobotrya japonica|Rosaceae|EX|mai-jul|?|AC|panículas brancas felpudas||
+68|Pessegueiro|Prunus persica|Rosaceae|EX|jul-set|?|AC|flores rosa no galho nu|Peach: Your qualities, like your charms, are unequalled|G
+69|Ameixeira|Prunus salicina|Rosaceae|EX|jul-ago|?|AC|flores brancas em massa|Plum Tree: Fidelity|G*
+70|Ameixeira-de-jardim|Prunus cerasifera|Rosaceae|EX|ago-set|?|AC|flor rosa-pálido e folha vinho||
+71|Macieira|Malus domestica|Rosaceae|EX|set-out|?|AC|botões rosa e flor branca|Apple (blossom): Preference|G*
+72|Pereira|Pyrus communis|Rosaceae|EX|ago-set|?|AC|flores brancas de anteras roxas|Pear: Affection|G*
+73|Marmeleiro|Cydonia oblonga|Rosaceae|EX|set-out|?|AC|flor rosa-pálido solitária|Quince: Temptation|G*
+74|Caquizeiro|Diospyros kaki|Ebenaceae|EX|set-out|?|AC|flor creme em urna||
+75|Abacateiro|Persea americana|Lauraceae|EX|jul-set|?|AC|panículas verde-amareladas||
+76|Mangueira|Mangifera indica|Anacardiaceae|EX|jun-set|?|AC|panículas rosadas||
+77|Limoeiro|Citrus limon|Rutaceae|EX|jul-out|?|AC|botões roxos e flor branca|Lemon Blossoms: Fidelity in love|G*
+78|Mexeriqueira|Citrus reticulata|Rutaceae|EX|ago-out|?|AC|flores brancas cerosas||
+79|Cidreira (fruta)|Citrus medica|Rutaceae|EX|ago-out|?|AC|flores brancas e fruto rugoso|Citron: Ill-natured beauty|G
+80|Romãzeira|Punica granatum|Lythraceae|EX|set-dez|?|AC|flor vermelho-alaranjada|Pomegranate, Flower: Mature elegance|G*
+81|Oliveira|Olea europaea|Oleaceae|EX|set-out|?|AC|cachinhos brancos, folhas prateadas|Olive: Peace|G
+82|Loureiro|Laurus nobilis|Lauraceae|EX|jul-set|?|AC|umbelas amarelo-creme|Bay Leaf: I change but in death|G
+83|Ligustro|Ligustrum lucidum|Oleaceae|EX|nov-jan|?|AC|panículas brancas|Privet: Prohibition|G*
+84|Uva-do-japão|Hovenia dulcis|Rhamnaceae|EX|nov-jan|?|AC|flores verde-creme miúdas||
+85|Ipê-de-jardim|Tecoma stans|Bignoniaceae|EX|ano|?|AC|sinos amarelos||
+86|Espirradeira|Nerium oleander|Apocynaceae|EX|set-mar|?|AC|flores rosa em tufo|Oleander: Beware|G
+87|Jasmim-manga|Plumeria rubra|Apocynaceae|EX|dez-mar|?|AC|flores cerosas perfumadas||
+88|Iúca|Yucca gigantea|Asparagaceae|EX|out-jan|?|AC|panícula de sinos brancos||
+89|Pitósporo|Pittosporum tobira|Pittosporaceae|EX|ago-out|?|AC|flores creme perfumadas||
+90|Laurotino|Viburnum tinus|Viburnaceae|EX|jun-set|?|AC|corimbos brancos de botões rosa|Laurustinus: A token|G*
+91|Manacá-de-Curitiba|Brunfelsia pauciflora|Solanaceae|BR|set-nov|?|PMC|flores roxas que clareiam para branco||
+92|Esponjinha|Calliandra brevipes|Fabaceae|PR|jun-set|?|AC|pompons rosa e branco||
+93|Topete-de-cardeal|Calliandra tweedii|Fabaceae|PR|ago-dez|?|AC|pompons vermelhos||
+94|Esponjinha-vermelha|Calliandra haematocephala|Fabaceae|EX|abr-ago|?|AC|pompons vermelhos grandes||
+95|Sensitiva|Mimosa pudica|Fabaceae|BR|nov-mar|?|AC|pompons rosa e folhas que se fecham|Sensitive Plant: Sensibility|G*
+96|Lanterninha-japonesa|Callianthe megapotamica|Malvaceae|PR|ano|?|AC|sino vermelho e amarelo pendente||
+97|Hibisco-colibri|Malvaviscus arboreus|Malvaceae|EX|ano|?|AC|flor vermelha que nunca abre||
+98|Rosa-louca|Hibiscus mutabilis|Malvaceae|EX|mar-mai|?|AC|flor branca que fica rosa|Hibiscus: Delicate beauty|G*
+99|Hibisco-da-síria|Hibiscus syriacus|Malvaceae|EX|nov-mar|?|AC|flor lilás de centro vinho|Hibiscus: Delicate beauty|G*
+100|Jacobínia|Justicia carnea|Acanthaceae|BR|mar-jun|?|AC|plumas rosa||
+101|Camarão-amarelo|Pachystachys lutea|Acanthaceae|EX|ano|?|AC|brácteas amarelas e flor branca||
+102|Camarão-vermelho|Justicia brandegeeana|Acanthaceae|EX|ano|?|AC|brácteas cor de camarão||
+103|Tumbérgia-arbustiva|Thunbergia erecta|Acanthaceae|EX|out-abr|?|AC|trombeta roxa de garganta amarela||
+104|Petúnia-mexicana|Ruellia simplex|Acanthaceae|EX|ano|?|AC|flor lilás efêmera, folhas estreitas||
+105|Brinco-de-princesa|Fuchsia regia|Onagraceae|PR|out-mar|?|AC|pendente vermelho e roxo|Fuchsia, Scarlet: Taste|G*
+106|Brinco-híbrido|Fuchsia × hybrida|Onagraceae|EX|ano|?|UPF|saia roxa pendente|Fuchsia, Scarlet: Taste|G*
+107|Murta-de-cheiro|Murraya paniculata|Rutaceae|EX|set-mar|?|AC|flores brancas perfumadas||
+108|Murta|Myrtus communis|Myrtaceae|EX|nov-dez|?|AC|flor branca de estames|Myrtle: Love|G*
+109|Buquê-de-noiva|Spiraea cantoniensis|Rosaceae|EX|ago-set|?|AC|buquês brancos em ramos arqueados||
+110|Rafiolepe|Rhaphiolepis indica|Rosaceae|EX|ago-out|?|AC|flores rosa-claro||
+111|Piracanta|Pyracantha coccinea|Rosaceae|EX|set-nov|?|AC|flores brancas e bagas laranja||
+112|Abélia|Abelia × grandiflora|Caprifoliaceae|EX|nov-abr|?|AC|sininhos brancos||
+113|Lilás|Syringa vulgaris|Oleaceae|EX|set-out|?|AC|panícula lilás|Lilac, Purple: First emotions of love|G*
+114|Camélia-sasanqua|Camellia sasanqua|Theaceae|EX|abr-jun|?|AC|flor rosa simples de estames amarelos||
+115|Bela-emília|Plumbago auriculata|Plumbaginaceae|EX|set-abr|?|AC|tufos azul-céu||
+116|Sálvia-mexicana|Salvia leucantha|Lamiaceae|EX|mar-jul|?|AC|espigas roxas aveludadas||
+117|Sálvia-guaranítica|Salvia guaranitica|Lamiaceae|BR|out-mai|?|AC|flores azul-cobalto, cálice preto|Salvia, Blue: Wisdom|G*
+118|Lantana-lilás|Lantana montevidensis|Verbenaceae|PR|ano|?|AC|buquês lilás rasteiros|Lantana: Rigour|G*
+119|Coroa-de-cristo|Euphorbia milii|Euphorbiaceae|EX|ano|?|AC|brácteas vermelhas e espinhos||
+120|Ixora|Ixora coccinea|Rubiaceae|EX|ano|?|AC|buquê vermelho de estrelinhas||
+121|Flor-de-coral|Russelia equisetiformis|Plantaginaceae|EX|ano|?|AC|tubinhos vermelhos em ramos finos||
+122|Carqueja|Baccharis crispa|Asteraceae|PR|set-fev|?|UPF|caule alado e capítulos creme||
+123|Alecrim-do-campo|Baccharis dracunculifolia|Asteraceae|PR|mar-jun|?|AC|capítulos brancos miúdos||
+124|Assa-peixe|Vernonanthura polyanthes|Asteraceae|BR|jul-set|?|NV (Apiculturar)|panículas brancas||
+125|Margaridão|Tithonia diversifolia|Asteraceae|EX|abr-jul|?|AC|capítulos amarelos grandes||
+126|Margarida-amarela|Euryops pectinatus|Asteraceae|EX|jun-out|?|AC|margaridas amarelas e folha cinza||
+127|Margarida-arbustiva|Argyranthemum frutescens|Asteraceae|EX|jun-nov|?|AC|margaridas brancas||
+128|Cinerária|Pericallis × hybrida|Asteraceae|EX|jul-out|?|AC|almofada de flores azuis e roxas||
+129|Arnica-brasileira|Solidago chilensis|Asteraceae|PR|dez-abr|?|AC|panícula amarelo-ouro|Golden Rod: Precaution|G*
+130|Gervão-roxo|Verbena bonariensis|Verbenaceae|PR|out-abr|?|AC|cachinhos lilás em hastes altas|Vervain: Enchantment|G*
+131|Maria-mole|Senecio brasiliensis|Asteraceae|PR|set-nov|?|AC|capítulos amarelos||
+132|Mil-folhas|Achillea millefolium|Asteraceae|EX|nov-mar|?|AC|corimbos brancos, folha plumosa|Achillea Millefolia: War|G
+133|Tecomária|Tecoma capensis|Bignoniaceae|EX|ano|?|AC|trombetas laranja||
+134|Cipó-de-são-joão|Pyrostegia venusta|Bignoniaceae|PR|mai-set|?|PIG|tubos laranja em cascata||
+135|Unha-de-gato|Dolichandra unguis-cati|Bignoniaceae|PR|set-nov|?|AC|trombetas amarelas e gavinhas em garra||
+136|Maracujá-azul|Passiflora caerulea|Passifloraceae|PR|nov-mar|?|AC|coroa azul, branca e roxa|Passion Flower: Religious superstition|G
+137|Maracujá-do-mato|Passiflora actinia|Passifloraceae|PR|nov-fev|?|AC|coroa listrada branca e roxa|Passion Flower: Religious superstition|G
+138|Jitirana|Ipomoea cairica|Convolvulaceae|PR|ano|?|AC|funil lilás, folha palmada|Morning Glory: Affectation|G*
+139|Glicínia|Wisteria sinensis|Fabaceae|EX|ago-set|?|AC|cachos lilás pendentes||
+140|Madressilva|Lonicera japonica|Caprifoliaceae|EX|set-dez|?|AC|tubos brancos que amarelam|Honeysuckle: Generous and devoted affection|G*
+141|Cipó-de-barba|Clematis bonariensis|Ranunculaceae|PR|out-jan|?|AC|flores brancas e frutos plumosos|Clematis: Mental beauty|G
+142|Jasmim-dos-poetas|Jasminum officinale|Oleaceae|EX|nov-mar|?|AC|estrelas brancas perfumadas|Jasmine: Amiability|G*
+143|Jasmim-amarelo|Jasminum mesnyi|Oleaceae|EX|jul-set|?|AC|flor amarela semidobrada|Jasmine, Yellow: Grace and elegance|G*
+144|Jasmim-estrela|Trachelospermum jasminoides|Apocynaceae|EX|out-dez|?|AC|cata-ventos brancos||
+145|Tumbérgia-azul|Thunbergia grandiflora|Acanthaceae|EX|out-mar|?|AC|taças azul-lavanda||
+146|Amarelinha|Thunbergia alata|Acanthaceae|EX|ano|?|AC|flor laranja de olho preto||
+147|Alamanda|Allamanda cathartica|Apocynaceae|BR|nov-abr|?|AC|trombeta amarela||
+148|Dipladênia|Mandevilla sanderi|Apocynaceae|BR|out-abr|?|AC|trombetas rosa||
+149|Sete-léguas|Podranea ricasoliana|Bignoniaceae|EX|dez-mar|?|AC|sinos rosa estriados||
+150|Viuvinha|Petrea volubilis|Verbenaceae|BR|set-nov|?|AC|cachos azul-violeta em estrela||
+151|Flor-de-cera|Hoya carnosa|Apocynaceae|EX|nov-fev|?|AC|umbela de estrelas cerosas|Wax Plant: Susceptibility|G*
+152|Videira|Vitis vinifera|Vitaceae|EX|set-out|?|AC|cachinhos verdes e gavinhas|Vine: Intoxication|G*
+153|Amora-do-mato|Rubus brasiliensis|Rosaceae|PR|set-nov|?|AC|flor branca e amora preta|Bramble: Remorse|G
+154|Narciso-trombeta|Narcissus pseudonarcissus|Amaryllidaceae|EX|jul-ago|?|AC|trombeta amarela|Daffodil: Regard|G
+155|Jacinto|Hyacinthus orientalis|Asparagaceae|EX|ago|?|AC|espiga perfumada de sininhos|Hyacinth: Sport, game, play|G*
+156|Tulipa|Tulipa gesneriana|Liliaceae|EX|ago-set|?|AC|taça vermelha|Tulip, Red: Declaration of love|G*
+157|Frésia|Freesia refracta|Iridaceae|EX|jul-set|?|AC|funis perfumados em fila||
+158|Ciclame|Cyclamen persicum|Primulaceae|EX|mai-set|?|AC|pétalas reviradas, folha marmorizada|Cyclamen: Diffidence|G*
+159|Prímula|Primula vulgaris|Primulaceae|EX|jun-set|?|AC|roseta de flores amarelas|Primrose: Early youth|G*
+160|Cravina|Dianthus chinensis|Caryophyllaceae|EX|jun-dez|?|IMP|pétalas franjadas|Pink: Pure love|D
+161|Cravo|Dianthus caryophyllus|Caryophyllaceae|EX|ago-dez|?|AC|flor dobrada franjada|Carnation, Striped: Refusal|G
+162|Cravo-poeta|Dianthus barbatus|Caryophyllaceae|EX|set-nov|?|AC|corimbos bicolores|Sweet William: Gallantry|G*
+163|Goivo|Matthiola incana|Brassicaceae|EX|jul-out|?|AC|espigas lilás|Stock: Lasting beauty|G*
+164|Goivo-amarelo|Erysimum cheiri|Brassicaceae|EX|jul-set|?|AC|cachos amarelo-ferrugem|Wall-flower: Fidelity in adversity|G
+165|Alisso|Lobularia maritima|Brassicaceae|EX|ano|?|AC|tapete de florzinhas brancas|Alyssum, Sweet: Worth beyond beauty|G*
+166|Ranúnculo|Ranunculus asiaticus|Ranunculaceae|EX|ago-set|?|AC|rosetas em camadas|Ranunculus: You are radiant with charms|G*
+167|Anêmona|Anemone coronaria|Ranunculaceae|EX|jul-set|?|AC|taça vermelha de centro negro|Anemone (Zephyr Flower): Sickness|G
+168|Miosótis|Myosotis sylvatica|Boraginaceae|EX|jul-out|?|AC|florzinhas azuis de olho amarelo|Forget me not: True love|G*
+169|Esporinha|Consolida ajacis|Ranunculaceae|EX|set-nov|?|AC|espigas azuis com esporão|Larkspur: Lightness. Levity|G*
+170|Centáurea|Centaurea cyanus|Asteraceae|EX|set-dez|?|AC|capítulo azul franjado|Bachelor's Buttons: Celibacy|G
+171|Nigela|Nigella damascena|Ranunculaceae|EX|set-nov|?|AC|flor azul em véu de folhas|Love in a Mist: Perplexity|G*
+172|Tremoço-ornamental|Lupinus × hybridus|Fabaceae|EX|set-nov|?|AC|espigas coloridas|Lupine: Voraciousness. Imagination|G*
+173|Dedaleira|Digitalis purpurea|Plantaginaceae|EX|set-dez|?|AC|sinos pintalgados|Foxglove: Insincerity|G*
+174|Papoula-da-califórnia|Eschscholzia californica|Papaveraceae|EX|set-dez|?|AC|taças laranja de seda||
+175|Malva-rosa|Alcea rosea|Malvaceae|EX|nov-fev|?|AC|taças em haste alta|Hollyhock: Ambition. Fecundity|G*
+176|Petúnia|Petunia × atkinsiana|Solanaceae|EX|set-abr|?|AC|funis aveludados|Petunia: Your presence soothes me|G*
+177|Verbena-de-jardim|Glandularia × hybrida|Verbenaceae|EX|set-abr|?|AC|buquês vermelhos|Verbena, Scarlet: Unite against evil|G*
+178|Gerânio|Pelargonium × hortorum|Geraniaceae|EX|ano|?|AC|umbelas vermelhas|Geranium, Scarlet: Comforting|G*
+179|Gerânio-pendente|Pelargonium peltatum|Geraniaceae|EX|set-mar|?|AC|flores rosa, folha de hera|Geranium, Ivy: Bridal favour|G*
+180|Balsamina|Impatiens balsamina|Balsaminaceae|EX|dez-mar|?|AC|flores coladas ao caule|Balsam, Red: Touch me not. Impatient resolves|G
+181|Maria-sem-vergonha|Impatiens walleriana|Balsaminaceae|EX|ano|?|AC|flor chata rosa|Balsam, Yellow: Impatience|G
+182|Torênia|Torenia fournieri|Linderniaceae|EX|nov-abr|?|AC|flor azul de lábio roxo||
+183|Crista-de-galo|Celosia argentea var. cristata|Amaranthaceae|EX|dez-abr|?|AC|crista vermelha aveludada|Cockscomb Amaranth: Foppery|G*
+184|Perpétua|Gomphrena globosa|Amaranthaceae|EX|dez-abr|?|AC|bolinhas magenta|Globe Amaranth: Immortality|G*
+185|Rabo-de-gato|Amaranthus caudatus|Amaranthaceae|EX|dez-mar|?|AC|cordões vinho pendentes|Love lies Bleeding: Hopeless, not heartless|G*
+186|Cravo-francês|Tagetes patula|Asteraceae|EX|set-mai|?|AC|pompons laranja e grená|Marigold, French: Jealousy|G*
+187|Áster-da-china|Callistephus chinensis|Asteraceae|EX|dez-mar|?|AC|capítulos roxos|Aster, China: Variety|G*
+188|Coreópsis|Coreopsis lanceolata|Asteraceae|EX|nov-mar|?|AC|margaridas amarelas|Coreopsis: Always cheerful|G*
+189|Rudbéquia|Rudbeckia hirta|Asteraceae|EX|dez-mar|?|AC|flor amarela de cone preto|Rudbeckia: Justice|G*
+190|Equinácea|Echinacea purpurea|Asteraceae|EX|dez-mar|?|AC|flor rosa de cone laranja||
+191|Gailárdia|Gaillardia × grandiflora|Asteraceae|EX|dez-abr|?|AC|rodas vermelho e amarelo||
+192|Cosmos-rosa|Cosmos bipinnatus|Asteraceae|EX|dez-mai|?|AC|pétalas rosa, folha filiforme||
+193|Gazânia|Gazania rigens|Asteraceae|EX|ago-mar|?|AC|estrela laranja de olhos escuros||
+194|Gérbera|Gerbera jamesonii|Asteraceae|EX|ano|?|AC|margarida grande||
+195|Agerato|Ageratum houstonianum|Asteraceae|EX|out-abr|?|AC|pompons lavanda||
+196|Lobélia|Lobelia erinus|Campanulaceae|EX|set-mar|?|AC|florzinhas azul-cobalto|Lobelia: Malevolence|G*
+197|Escabiosa|Scabiosa atropurpurea|Caprifoliaceae|EX|set-dez|?|AC|almofada vinho|Scabious, Sweet: Widowhood|G*
+198|Vinca|Catharanthus roseus|Apocynaceae|EX|ano|?|AC|estrela rosa|Periwinkle: Tender recollections|D
+199|Sálvia-farinácea|Salvia farinacea|Lamiaceae|EX|nov-abr|?|AC|espigas azuis|Salvia, Blue: Wisdom|G*
+200|Gladíolo|Gladiolus × hortulanus|Iridaceae|EX|out-fev|?|AC|espiga de funis|Gladiolus: Ready armed|G*
+201|Íris-germânica|Iris germanica|Iridaceae|EX|set-out|?|AC|pétalas com barba|Iris: Message|G*
+202|Moreia|Dietes iridioides|Iridaceae|EX|set-mar|?|AC|flor branca com manchas amarelas||
+203|Falso-íris|Neomarica caerulea|Iridaceae|BR|set-jan|?|AC|flor azul de um dia||
+204|Hemerocale|Hemerocallis fulva|Asphodelaceae|EX|nov-fev|?|AC|trombeta laranja|Day Lily: Coquetry|G*
+205|Amarílis|Hippeastrum × hybridum|Amaryllidaceae|EX|ago-nov|?|AC|trombetas vermelhas|Amaryllis: Pride. Timidity. Splendid beauty|G*
+206|Açucena-nativa|Hippeastrum reticulatum|Amaryllidaceae|BR|fev-mai|?|AC|trombeta rosa reticulada|Amaryllis: Pride. Timidity. Splendid beauty|G*
+207|Beladona|Amaryllis belladonna|Amaryllidaceae|EX|fev-mar|?|AC|trombetas rosa em haste nua|Amaryllis: Pride. Timidity. Splendid beauty|G*
+208|Lírio-aranha|Lycoris radiata|Amaryllidaceae|EX|mar-abr|?|AC|estames longos vermelhos||
+209|Clívia|Clivia miniata|Amaryllidaceae|EX|ago-out|?|AC|umbela laranja||
+210|Lírio-do-vento|Zephyranthes candida|Amaryllidaceae|BR|jan-abr|?|AC|estrela branca|Zephyr Flower: Expectation|G
+211|Tulbágia|Tulbaghia violacea|Amaryllidaceae|EX|ano|?|AC|umbela lilás||
+212|Lírio-papagaio|Alstroemeria psittacina|Alstroemeriaceae|BR|nov-jan|?|AC|tubos vermelho-verdes||
+213|Gloxínia|Sinningia speciosa|Gesneriaceae|BR|nov-fev|?|AC|sino aveludado roxo|Gloxinia: A proud spirit|G*
+214|Rainha-do-abismo|Sinningia douglasii|Gesneriaceae|PR|set-dez|?|AC|tubos rosa pintados||
+215|Batata-de-perdiz|Sinningia allagophylla|Gesneriaceae|PR|nov-fev|?|AC|tubos laranja||
+216|Lírio-do-brejo|Hedychium coronarium|Zingiberaceae|EX|jan-mai|?|AC|flores brancas como borboletas||
+217|Bastão-do-imperador|Etlingera elatior|Zingiberaceae|EX|ano|?|AC|tocha vermelha||
+218|Alpínia|Alpinia purpurata|Zingiberaceae|EX|ano|?|AC|brácteas vermelhas||
+219|Helicônia-papagaio|Heliconia rostrata|Heliconiaceae|EX|nov-abr|?|AC|brácteas pendentes vermelhas e amarelas||
+220|Ave-do-paraíso|Strelitzia reginae|Strelitziaceae|EX|jun-out|?|AC|crista laranja e azul||
+221|Antúrio|Anthurium andraeanum|Araceae|EX|ano|?|AC|coração vermelho envernizado||
+222|Lírio-da-paz|Spathiphyllum wallisii|Araceae|EX|set-mar|?|AC|espata branca||
+223|Calanchoê|Kalanchoe blossfeldiana|Crassulaceae|EX|jun-set|?|AC|buquês vermelhos e folhas carnudas||
+224|Babosa-arbórea|Aloe arborescens|Asphodelaceae|EX|jun-jul|?|AC|velas vermelho-laranja|Aloe: Religious superstition|G
+225|Trapoeraba-roxa|Tradescantia pallida|Commelinaceae|EX|ano|?|AC|flor rosa em folha roxa|Spiderwort: Esteem, not love|G*
+226|Trapoeraba-azul|Commelina erecta|Commelinaceae|PR|out-mar|?|AC|duas pétalas azuis||
+227|Azedinha-rosa|Oxalis debilis|Oxalidaceae|BR|ago-dez|?|AC|sininhos rosa e folha de trevo|Wood Sorrel: Joy|G*
+228|Morrião|Lysimachia arvensis|Primulaceae|EX|set-dez|?|AC|estrelinha laranja|Pimpernel: The weather-glass|D
+229|Dente-de-leão|Taraxacum officinale|Asteraceae|EX|ano|?|AC|capítulo amarelo e bola de sementes|Dandelion: Rustic oracle|G*
+230|Trevo-branco|Trifolium repens|Fabaceae|EX|ano|?|DM|cabecinhas brancas|Clover, White: Think of me|G*
+231|Trevo-vermelho|Trifolium pratense|Fabaceae|EX|ano|?|DM|cabeças rosa|Clover, Red: Industry|G*
+232|Tojo|Ulex europaeus|Fabaceae|EX|ano|?|DM|flores amarelas entre espinhos|Furze: Love for all seasons|G*
+233|Ervilhaca-miúda|Vicia angustifolia|Fabaceae|EX|jul-dez|?|DM|flor magenta e gavinhas||
+234|Ervilhaca|Vicia sativa|Fabaceae|EX|ago-out|?|AC|flores roxas e gavinhas||
+235|Tremoço-branco|Lupinus albus|Fabaceae|EX|jul-set|?|AC|espigas brancas, folha palmada|Lupine: Voraciousness. Imagination|G*
+236|Nabo-forrageiro|Raphanus sativus|Brassicaceae|EX|jul-set|?|UPF|cruz branca e lilás||
+237|Trigo-mourisco|Fagopyrum esculentum|Polygonaceae|EX|mar-mai|?|AC|cachos brancos rosados||
+238|Aveia-preta|Avena strigosa|Poaceae|EX|ago-set|?|AC|panícula pendente|Oats: The witching soul of music|G
+239|Soja|Glycine max|Fabaceae|EX|dez-jan|?|UEM|florzinhas roxas e vagens felpudas||
+240|Feijão|Phaseolus vulgaris|Fabaceae|EX|nov-dez,mar-abr|?|AC|flor-borboleta branca ou lilás e vagens||
+241|Morangueiro|Fragaria × ananassa|Rosaceae|EX|jul-out|?|AC|flor branca e fruto vermelho|Strawberry: Perfect excellence|G*
+242|Abacaxi|Ananas comosus|Bromeliaceae|BR|ano|?|AC|espiga de florzinhas roxas|Pine-apple: You are perfect|D
+243|Manjericão|Ocimum basilicum|Lamiaceae|EX|dez-mar|?|AC|espigas brancas|Basil: Hatred|G
+244|Melissa|Melissa officinalis|Lamiaceae|EX|nov-fev|?|AC|florzinhas brancas|Balm: Sympathy|G
+245|Hortelã-pimenta|Mentha × piperita|Lamiaceae|EX|dez-mar|?|AC|espigas lilás|Peppermint: Warmth of feeling|D
+246|Funcho|Foeniculum vulgare|Apiaceae|EX|nov-fev|?|AC|umbelas amarelas|Fennel: Worthy all praise|G*
+247|Salsa|Petroselinum crispum|Apiaceae|EX|set-nov|?|AC|umbelas amareladas|Parsley: Festivity|G
+248|Borragem|Borago officinalis|Boraginaceae|EX|ago-nov|?|AC|estrela azul|Borage: Bluntness|G*
+249|Ora-pro-nóbis|Pereskia aculeata|Cactaceae|BR|mar-mai|?|AC|flores creme e espinhos||
+250|Melindre|Glandularia peruviana|Verbenaceae|PR|set-mar|?|AC|buquês rasteiros vermelhos||
+251|Ninfeia|Nymphaea spp.|Nymphaeaceae|EX|out-abr|?|AC|estrela flutuante|Water Lily: Purity of heart|G*
+252|Lótus|Nelumbo nucifera|Nelumbonaceae|EX|dez-fev|?|AC|flor rosa acima da água|Lotus Flower: Estranged love|G
+253|Aguapé|Pontederia crassipes|Pontederiaceae|BR|set-mar|?|AC|espiga lilás||
+254|Rainha-dos-lagos|Pontederia cordata|Pontederiaceae|BR|dez-mar|?|AC|espiga azul||
+255|Sagitária|Sagittaria montevidensis|Alismataceae|PR|nov-mar|?|AC|flor branca com mancha vinho||
+256|Chapéu-de-couro|Echinodorus grandiflorus|Alismataceae|PR|out-fev|?|AC|flores brancas, folhas grandes||
+257|Cruz-de-malta|Ludwigia peruviana|Onagraceae|PR|ano|?|AC|quatro pétalas amarelas||
+258|Papoula-d'água|Hydrocleys nymphoides|Alismataceae|BR|nov-mar|?|AC|taça amarela flutuante||
+259|Estrela-branca-aquática|Nymphoides indica|Menyanthaceae|BR|nov-mar|?|AC|estrelinhas franjadas||
+260|Chuva-de-ouro|Gomesa flexuosa|Orchidaceae|PR|ano|?|DM|nuvem de bailarinas amarelas|Orchis: A belle|D
+261|Orquídea-crespa|Gomesa crispa|Orchidaceae|PR|jun|?|NV (Eco Irrigação)|flores pardo-amarelas|Orchis: A belle|D
+262|Epidendro-laranja|Epidendrum fulgens|Orchidaceae|PR|fev-mar,set-out|?|DM|buquê laranja|Orchis: A belle|D
+263|Epidendro-crucifixo|Epidendrum secundum|Orchidaceae|PR|ano|?|AC|bola rosa|Orchis: A belle|D
+264|Eulófia|Eulophia alta|Orchidaceae|PR|fev-abr|?|DM|haste vinho e verde|Orchis: A belle|D
+265|Catleia-coccínea|Cattleya coccinea|Orchidaceae|PR|mai-ago|?|AC|flor escarlate pequena|Orchis: A belle|D
+266|Catleia-loddigesii|Cattleya loddigesii|Orchidaceae|PR|jul-set|?|NV (Orquidaria Rosita)|flor lilás de labelo franjado|Orchis: A belle|D
+267|Catleia-intermédia|Cattleya intermedia|Orchidaceae|PR|set-nov|?|AC|rosa-pálido, labelo roxo|Orchis: A belle|D
+268|Laelia-purpurata|Cattleya purpurata|Orchidaceae|PR|out-dez|?|AC|flor branca grande, labelo púrpura|Orchis: A belle|D
+269|Baptistônia|Gomesa sarcodes|Orchidaceae|PR|dez-mar|?|NV (Perfil da Planta)|amarela pintada de vinho|Orchis: A belle|D
+270|Miltônia|Miltonia flavescens|Orchidaceae|PR|dez-mar|?|AC|estrelas amarelo-palha|Orchis: A belle|D
+271|Zigopétalo|Zygopetalum maxillare|Orchidaceae|PR|jan-abr|?|AC|verde pintada, labelo azul|Orchis: A belle|D
+272|Bifrenária|Bifrenaria harrisoniae|Orchidaceae|BR|set-nov|?|AC|creme cerosa, labelo vinho|Orchis: A belle|D
+273|Maxilária|Maxillaria picta|Orchidaceae|PR|jun-set|?|AC|amarelas pintadas|Orchis: A belle|D
+274|Brassavola|Brassavola tuberculata|Orchidaceae|BR|fev|?|NV (blog)|estrelas brancas|Orchis: A belle|D
+275|Dendróbio-nobile|Dendrobium nobile|Orchidaceae|EX|ago-set|?|NV (Eco Irrigação)|flores lilás ao longo da cana|Orchis: A belle|D
+276|Falenópsis|Phalaenopsis híbridas|Orchidaceae|EX|jun-out|?|AC|flores-borboleta em arco|Orchis: A belle|D
+277|Oncídio Sharry Baby|Oncidium Sharry Baby|Orchidaceae|EX|jun-set|?|NV (Forth Jardim)|flores vinho, cheiro de chocolate|Orchis: A belle|D
+278|Branca-de-neve|Coelogyne cristata|Orchidaceae|EX|jul-ago|?|NV (Orquidaria Rosita)|flores brancas de crista amarela|Orchis: A belle|D
+279|Bromélia-incurvada|Vriesea incurvata|Bromeliaceae|PR|fev-jun|div|NM|espada vermelha e amarela||
+280|Vriesea-da-serra|Vriesea altodaserrae|Bromeliaceae|PR|dez|?|MAR|brácteas coloridas||
+281|Gravatá-cilíndrico|Aechmea cylindrata|Bromeliaceae|PR|dez|?|MAR|espiga rosa e azul||
+282|Bromélia-de-pedra|Vriesea philippocoburgii|Bromeliaceae|PR|nov-mai|?|MAR|haste ramificada vermelha||
+283|Gravatá|Aechmea distichantha|Bromeliaceae|PR|set-dez|?|AC|panícula rosa e flores azuis||
+284|Bromélia-recurvada|Aechmea recurvata|Bromeliaceae|PR|jul-set|?|AC|brácteas vermelhas||
+285|Gravatá-de-lagarto|Aechmea nudicaulis|Bromeliaceae|PR|out-jan|?|AC|haste vermelha e espiga amarela||
+286|Lágrima-de-rainha|Billbergia nutans|Bromeliaceae|PR|jun-ago|?|AC|cacho pendente rosa e azul||
+287|Bilbérgia-zebra|Billbergia zebrina|Bromeliaceae|PR|abr-jun|?|AC|brácteas rosa e folhas listradas||
+288|Cravo-do-mato|Tillandsia aeranthos|Bromeliaceae|PR|ago-out|?|AC|espiga rosa e flor azul||
+289|Tilândsia|Tillandsia stricta|Bromeliaceae|PR|jun-out|?|AC|espiga rosa pendente||
+290|Banana-do-mato|Bromelia antiacantha|Bromeliaceae|PR|dez-fev|?|AC|centro vermelho em roseta espinhosa||
+291|Dyckia|Dyckia spp.|Bromeliaceae|PR|set-mar|?|AC (dissertação UEPG)|haste laranja e roseta espinhosa||
+292|Cacto-macarrão|Rhipsalis spp.|Cactaceae|PR|jun-out|?|AC|florzinhas creme nos fios||
+293|Flor-de-páscoa|Hatiora gaertneri|Cactaceae|BR|set-out|?|AC|estrela vermelha||
+294|Rainha-da-noite|Epiphyllum oxypetalum|Cactaceae|EX|dez-mar|?|AC|flor branca noturna|Night-blooming Cereus: Transient beauty|G*
+295|Tuna|Cereus hildmannianus|Cactaceae|PR|nov-jan|?|AC|flor branca noturna em cacto colunar||
+296|Palma-do-mato|Opuntia monacantha|Cactaceae|PR|out-dez|?|AC|flor amarela sobre a raquete||
+297|Margarida-do-campo|Aspilia montevidensis|Asteraceae|PR|ano|?|BBL|margarida amarela pilosa||
+298|Cravo-do-campo|Campuloclinium macrocephalum|Asteraceae|PR||?|BBL|pompom lilás-rosado||
+299|Petúnia-do-campo|Petunia linoides|Solanaceae|PR||?|BBL|funil rosa rasteiro||
+300|Caraguatá-do-campo|Eryngium sanguisorba|Apiaceae|PR||?|BBL|cabeças azul-esverdeadas||
