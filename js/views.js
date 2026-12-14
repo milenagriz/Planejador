@@ -140,8 +140,9 @@ function blocoHora() {
   const i = c.t.indexOf(c.d);
   const txt = i < 0 ? esc(c.t) : esc(c.t.slice(0, i)) + '<strong class="accent">' + esc(c.d) + '</strong>' + esc(c.t.slice(i + c.d.length));
   return '<p class="label row between"><span>Que horas são</span><span class="fed" style="font-size:15px;letter-spacing:0">' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + '</span></p>' +
-    '<blockquote class="it" style="margin:0;font-size:18px;line-height:1.4">“' + txt + '”</blockquote>' +
-    '<p class="small muted">' + esc(c.autor + ', ' + c.obra + ' (' + c.ano + ')') + (c.tr ? ' · tradução nossa' : '') + '</p>';
+    (c.r ? '<p style="margin:0;font-size:18px;line-height:1.4">' + txt + '</p>'
+         : '<blockquote class="it" style="margin:0;font-size:18px;line-height:1.4">“' + txt + '”</blockquote>') +
+    '<p class="small muted">' + esc(c.autor + ', ' + c.obra + ' (' + c.ano + ')') + (c.r ? ' · resumo nosso, obra protegida' : c.tr ? ' · tradução nossa' : '') + '</p>';
 }
 // ---------- MÊS ----------
 function vMes(ano, mes, sel) {

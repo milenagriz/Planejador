@@ -43,6 +43,16 @@ OBRAS = {
  "luva": ("Machado de Assis", "A mão e a luva", 1874, "A-Mao-e-A-Luva_53101"),
  "austen": ("Jane Austen", "Amor e amizade e outros escritos de juventude", 1790, "Love-and-Freindship_1212"),
  "quixote": ("Miguel de Cervantes", "Dom Quixote", 1605, "Don-Quijote_2000 (espanhol)"),
+ "estrangeiro": ("Albert Camus", "O estrangeiro", 1942, "obra protegida: só resumo"),
+ "nausea": ("Jean-Paul Sartre", "A náusea", 1938, "obra protegida: só resumo"),
+ "admiravel": ("Aldous Huxley", "Admirável mundo novo", 1932, "obra protegida: só resumo"),
+ "maus": ("Art Spiegelman", "Maus", 1991, "obra protegida: só resumo"),
+ "lahiri": ("Jhumpa Lahiri", "Intérprete de males", 1999, "obra protegida: só resumo"),
+ "rum": ("Hunter S. Thompson", "Diário de um jornalista bêbado", 1998, "obra protegida: só resumo"),
+ "pereira": ("Antonio Tabucchi", "Afirma Pereira", 1994, "obra protegida: só resumo"),
+ "annefrank": ("Anne Frank", "O diário de Anne Frank", 1947, "obra protegida: só resumo"),
+ "nemesis": ("Philip Roth", "Nêmesis", 2010, "obra protegida: só resumo"),
+ "moyes": ("Jojo Moyes", "Como eu era antes de você", 2012, "obra protegida: só resumo"),
 }
 
 C = [
@@ -259,4 +269,21 @@ C += [
  ("21:55","austen","Quando chegamos a Ashburnham, eram quase dez horas, uma hora e meia mais tarde do que nos tinham pedido; mas Lady Greville é elegante demais (ou se julga assim) para ser pontual.","quase dez horas","When we arrived at Ashburnham, it was nearly ten o'clock, which was an hour and a half later than we were desired to be there; but Lady Greville is too fashionable (or fancies herself to be so) to be punctual."),
  # Cervantes
  ("15:00","quixote","O calor, e o dia em que lá chegaram, eram desses do mês de agosto, quando naquelas bandas o ardor costuma ser muito grande; a hora, três da tarde.","três da tarde","El calor, y el día que allí llegaron, era de los del mes de agosto, que por aquellas partes suele ser el ardor muy grande; la hora, las tres de la tarde"),
+]
+
+# Obras protegidas: só resumo nosso da cena, nunca trecho. (hora, obra, resumo, destaque, status da conferência)
+R = [
+ ("03:00","nemesis","Às três da manhã, um menino cambaleia até o banheiro do chalé Comanche, no acampamento de verão.","três da manhã","❓"),
+ ("13:30","estrangeiro","Por volta de uma e meia, Raymond volta com Masson, de braço enfaixado, e não há quem o faça rir.","uma e meia","✅"),
+ ("14:00","estrangeiro","Meursault pega o ônibus das duas horas para Marengo, onde vai velar a mãe.","ônibus das duas horas","✅"),
+ ("14:27","admiravel","Os quatro mil relógios elétricos do Centro de Bloomsbury marcam duas e vinte e sete, e a colmeia trabalha a todo vapor.","duas e vinte e sete","✅"),
+ ("14:30","maus","Vladek se espanta que já sejam duas e meia, com louça, jantar e comprimidos ainda por fazer.","duas e meia","❓"),
+ ("15:00","nausea","Às três da tarde, Roquentin sente a hora esquisita do dia: tarde demais ou cedo demais para qualquer coisa.","três da tarde","✅"),
+ ("15:47","moyes","No relato que Lou encontra, a morte assistida de um rapaz fica registrada às 15h47.","15h47","❓"),
+ ("16:00","admiravel","Os relógios do Centro batem quatro ao mesmo tempo, e vozes sem corpo chamam pelos alto-falantes.","batem quatro","❓"),
+ ("18:20","lahiri","Quando a mãe de Eliot chega, às seis e vinte, a sra. Sen já sumiu com todos os sinais de que esteve picando legumes.","às seis e vinte","❓"),
+ ("18:30","rum","Às seis e meia, o narrador sai do bar para a avenida, que escurece fresca e elegante.","Às seis e meia","❓"),
+ ("21:00","pereira","Já são nove horas quando Pereira veste o paletó cinza e sai rumo à Praça da Alegria.","nove horas","❓"),
+ ("21:30","maus","Às nove e meia da noite, Art sai para a consulta com Pavel, o analista que atende à noite.","nove e meia da noite","❓"),
+ ("22:00","annefrank","Anne conta que o inquilino do andar de cima não ia embora de jeito nenhum e ficou até as dez da noite.","até as dez da noite","✅"),
 ]
