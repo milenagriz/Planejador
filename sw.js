@@ -1,5 +1,5 @@
 // Guarda os arquivos do app no aparelho para abrir sem internet.
-const CACHE = 'planejador-v1';
+const CACHE = 'planejador-v2';
 const ARQUIVOS = [
   "./",
   "css/app.css",
@@ -29,6 +29,7 @@ const ARQUIVOS = [
   "img/poppy.webp",
   "index.html",
   "js/app.js",
+  "js/flores.js",
   "js/core.js",
   "js/logic.js",
   "js/views.js",

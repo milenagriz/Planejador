@@ -87,23 +87,12 @@ const moonSvg = (k, size, label) => {
 // Dias de lua cheia num mês (pela hora local do aparelho).
 const fullMoonDays = (y, m) => fasesEntre(new Date(y, m, 1).getTime(), new Date(y, m + 1, 1).getTime()).filter((f) => f.q === 0.5).map((f) => new Date(f.t).getDate());
 
-// Linguagem das flores, de Kate Greenaway (1884).
-const FLORES = [
-  { nome: 'Amor-perfeito', sentido: 'Pensamentos.', img: 'img/pansies.webp' },
-  { nome: 'Papoula vermelha', sentido: 'Consolo.', img: 'img/poppy.webp' },
-  { nome: 'Beladona', sentido: 'Silêncio.', img: '' },
-  { nome: 'Azaleia', sentido: 'Temperança.', img: 'img/azalea.webp' },
-  { nome: 'Hera', sentido: 'Fidelidade.', img: '' },
-  { nome: 'Alecrim', sentido: 'Lembrança.', img: '' },
-  { nome: 'Cipreste', sentido: 'Morte, luto.', img: '' },
-  { nome: 'Acanto', sentido: 'As belas-artes, artifício.', img: '' }
-];
 const CRIATURAS = ['raven', 'beetle', 'bee', 'skull', 'skeleton', 'duality'];
 const CRIATURA_NOME = { raven: 'corvo', beetle: 'besouro', bee: 'abelha', skull: 'caveira', skeleton: 'esqueleto', duality: 'vida e morte' };
-// Planta e criatura do mês: dezembro é hera e corvo.
-const plantaDoMes = (m) => FLORES[(m + 9) % 8];
+// Planta e criatura do mês: a planta vem do calendário floral (js/flores.js).
+const plantaDoMes = (m) => PLANTAS[DESTAQUE_MES[m]];
 const criaturaDoMes = (m) => CRIATURAS[(m + 1) % CRIATURAS.length];
-const florDoDia = (k) => { const d = parse(k); const doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5); return FLORES[doy % FLORES.length]; };
+const florDoDia = (k) => { const mmdd = k.slice(5), i = CAL_CHAVES.indexOf(mmdd); const id = CAL_DIAS[i]; return Object.assign({ id: id, nota: CAL_NOTAS[mmdd] || '', santo: DUMONT_SANTO[i] }, PLANTAS[id]); };
 
 // Espécimes do gabinete.
 const ESPECIMES = [

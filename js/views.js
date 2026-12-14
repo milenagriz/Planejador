@@ -49,7 +49,7 @@ function vHoje() {
   const grupos = HORAS.map((h) => {
     const lista = ts.filter((t) => (t.hora || 'laudes') === h.key);
     if (!lista.length) return '';
-    return '<div class="hour"><span class="fell">' + h.nome + '</span><span class="small muted it">' + h.quando + '</span></div>' + lista.map((t) => {
+    return '<div class="hour"><span class="fell">' + h.nome + '</span><span class="small muted it">' + h.quando + (RELOGIO[h.key] ? ' · ' + RELOGIO[h.key].nome.toLowerCase() : '') + '</span></div>' + lista.map((t) => {
       const on = feita(t, k);
       return '<div class="task' + (on ? ' done' : '') + '"><button class="check" data-a="marcar" data-id="' + t.id + '" data-d="' + k + '" aria-pressed="' + on + '" aria-label="' + esc((on ? 'Desmarcar: ' : 'Marcar como feita: ') + t.titulo) + '">' + (on ? '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7l3 3 7-7" stroke="#F2EADB" stroke-width="2" fill="none"/></svg>' : '') + '</button>' +
         '<span class="t">' + (t.prioridade ? '<span class="rub" aria-label="prioridade">✠</span>' : '') + esc(t.titulo) + (t.repete && t.repete !== 'nao' ? ' <span class="small muted">· ' + REPETE[t.repete].toLowerCase() + '</span>' : '') + '</span>' +
@@ -65,7 +65,7 @@ function vHoje() {
     '<div class="progress" role="img" aria-label="' + feitas + ' de ' + ts.length + ' tarefas feitas">' + prog + '</div></header>' +
     (ehPreguica(k) ? '<p class="card it">Hoje é o seu dia do direito à preguiça. As tarefas que se repetem não aparecem.</p>' : '') +
     '<section class="card" style="flex-direction:row;align-items:center">' + (flor.img ? '<img src="' + flor.img + '" alt="" width="64" height="64" style="object-fit:contain;flex:none">' : '<span class="mk m-daisyband" style="width:64px;height:40px;background:var(--label);flex:none" aria-hidden="true"></span>') +
-    '<div class="grow"><p class="label">Flor do dia</p><p class="fed" style="font-size:21px">' + flor.nome + '</p><p class="it">' + flor.sentido + '</p><p class="small muted">Kate Greenaway, 1884</p></div></section>' +
+    '<div class="grow"><p class="label">Flor do dia</p><p class="fed" style="font-size:21px">' + esc(flor.nome) + '</p><p class="small muted it">' + esc(flor.cien) + '</p><p class="it">' + esc(flor.sentido) + '</p><p class="small muted">' + esc(flor.origem) + (flor.nota ? ' · ' + esc(flor.nota) : '') + '</p></div></section>' +
     '<section class="stack"><div class="rule"><h2>Horas do dia</h2></div>' + (grupos || '<p class="it muted">Nenhuma tarefa para hoje. Acrescente abaixo.</p>') +
     '<details class="add card"><summary class="btn ghost block">+ Nova tarefa</summary>' + formTarefa(k) + '</details></section>' +
     '<section class="card"><div class="row between"><h2>Leitura de hoje</h2><a href="#livros" class="small">Acervo</a></div>' +
