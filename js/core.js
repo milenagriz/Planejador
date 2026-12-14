@@ -144,5 +144,56 @@ const VAZIO = () => ({
   ajustes: { tema: 'claro', metaLeitura: 'p50', ocultarPeso: false, pausarPeso: false, ultimoBackup: null, lugar: 'Cascavel' },
   tarefas: [], livros: [], leituras: [], pesos: [], medidas: [],
   cardapio: {}, refeicoes: {}, diario: {}, sonhos: {}, cartas: {}, prioridadesSemana: {}, preguica: {},
-  filmes: [], recortes: [], especimes: [], reparos: {}
+  filmes: [], recortes: [], especimes: [], reparos: {}, trechos: []
 });
+
+// ---------- TRECHOS IMPORTADOS (relógio literário) ----------
+// Trechos que a pessoa importa de um CSV (planilha "horas final"). Ficam só no aparelho, nunca no site.
+function lerCSV(txt) {
+  const linhas = []; let campo = '', linha = [], aspas = false;
+  txt = txt.replace(/^\uFEFF/, '');
+  for (let i = 0; i < txt.length; i++) {
+    const ch = txt[i];
+    if (aspas) {
+      if (ch === '"') { if (txt[i + 1] === '"') { campo += '"'; i++; } else aspas = false; }
+      else campo += ch;
+    } else if (ch === '"') aspas = true;
+    else if (ch === ',' || ch === ';' || ch === '\t') { linha.push(campo); campo = ''; }
+    else if (ch === '\n' || ch === '\r') { if (ch === '\r' && txt[i + 1] === '\n') i++; linha.push(campo); linhas.push(linha); linha = []; campo = ''; }
+    else campo += ch;
+  }
+  if (campo !== '' || linha.length) { linha.push(campo); linhas.push(linha); }
+  return linhas;
+}
+const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+// Converte as linhas do CSV em trechos: {h, autor, obra, ano, t, orig}
+function trechosDoCSV(linhas) {
+  if (!linhas.length) return [];
+  const cab = linhas[0].map(semAcento);
+  const col = (nomes) => cab.findIndex((x) => nomes.some((n) => x.startsWith(n)));
+  const iH = col(['hora']), iT = col(['trecho']), iTr = col(['traducao']), iO = col(['obra']), iA = col(['autor']);
+  if (iH < 0 || iT < 0) throw new Error('cabecalho');
+  const out = [];
+  for (const l of linhas.slice(1)) {
+    const m = String(l[iH] || '').match(/(\d{1,2}):(\d{2})/);
+    const orig = String(l[iT] || '').trim(), tr = iTr >= 0 ? String(l[iTr] || '').trim() : '';
+    if (!m || !orig || orig.startsWith('[')) continue;  // linhas vazias e resumos não contam
+    const obraCel = iO >= 0 ? String(l[iO] || '').trim() : '';
+    const a = obraCel.match(/^(.*?)\s*\((\d{3,4})\)\s*$/);
+    out.push({ h: m[1].padStart(2, '0') + ':' + m[2], autor: iA >= 0 ? String(l[iA] || '').trim() : '', obra: a ? a[1] : obraCel, ano: a ? +a[2] : '', t: tr || orig, orig: tr ? orig : '' });
+  }
+  return out;
+}
+// Junta as citações do app com os trechos importados. Um trecho importado substitui o resumo da mesma hora e do mesmo autor;
+// se não houver resumo correspondente e o texto ainda não estiver no app, entra como citação a mais naquela hora.
+function citacoesComTrechos() {
+  const lista = CITACOES_HORA.map((c) => Object.assign({}, c));
+  const norm = (s) => semAcento(s).replace(/[^a-z0-9]/g, '').slice(0, 40);
+  const jaTem = new Set(lista.map((c) => norm(c.t)));
+  for (const x of (S && S.trechos) || []) {
+    const alvo = lista.find((c) => c.r && !c.proprio && c.h === x.h && semAcento(OBRAS_HORA[c.o].autor) === semAcento(x.autor));
+    if (alvo) Object.assign(alvo, { t: x.t, orig: x.orig, proprio: 1, d: '' });
+    else if (!jaTem.has(norm(x.t))) lista.push({ h: x.h, t: x.t, orig: x.orig, d: '', proprio: 1, extra: { autor: x.autor, obra: x.obra, ano: x.ano } });
+  }
+  return lista.sort((a, b) => a.h < b.h ? -1 : a.h > b.h ? 1 : 0);
+}

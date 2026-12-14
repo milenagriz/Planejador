@@ -150,6 +150,7 @@ document.addEventListener('click', async (ev) => {
       if (!ok) S.ajustes.ultimoBackup = null;
       break;
     }
+    case 'apagar-trechos': if (!confirm('Apagar os trechos importados? O relógio volta a mostrar os resumos.')) return; S.trechos = []; aviso('Trechos apagados.'); break;
     case 'csv-peso': await entregar('peso.csv', csv([['data', 'kg', 'tendencia_7_dias']].concat(pesosOrd().map((p) => [p.data, String(p.kg).replace('.', ','), (tendencia(p.data) || 0).toFixed(2).replace('.', ',')]))), 'text/csv'); return;
     case 'csv-leitura': await entregar('leitura.csv', csv([['data', 'paginas', 'minutos', 'livro']].concat(S.leituras.map((l) => [l.data, l.paginas || 0, l.minutos || 0, ((S.livros.find((b) => b.id === l.livro) || {}).titulo) || '']))), 'text/csv'); return;
     case 'apagar-tudo':
@@ -224,6 +225,17 @@ document.addEventListener('input', (ev) => {
 
 document.addEventListener('change', async (ev) => {
   const el = ev.target;
+  if (el.dataset && el.dataset.a === 'importar-trechos' && el.files && el.files[0]) {
+    try {
+      const novos = trechosDoCSV(lerCSV(await el.files[0].text()));
+      if (!novos.length) { aviso('Nenhum trecho encontrado. Confira se a coluna TRECHO está preenchida.'); el.value = ''; return; }
+      if ((S.trechos || []).length && !confirm('Substituir os ' + S.trechos.length + ' trechos já importados pelos ' + novos.length + ' deste arquivo?')) { el.value = ''; return; }
+      S.trechos = novos; await salvar(true); render(true); ultimoMinuto = '';
+      const subst = citacoesComTrechos().filter((c) => c.proprio && c.r).length;
+      aviso(novos.length + ' trechos importados; ' + subst + ' no lugar de resumos.');
+    } catch (e) { aviso('Não consegui ler esse arquivo. Use o CSV da planilha, com as colunas HORA e TRECHO.'); }
+    el.value = ''; return;
+  }
   if (el.dataset && el.dataset.a === 'importar' && el.files && el.files[0]) {
     try {
       const dados = JSON.parse(await el.files[0].text());

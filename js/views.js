@@ -136,13 +136,14 @@ function ceuDaSemana(seg) {
 
 // ---------- RELÓGIO LITERÁRIO ----------
 function blocoHora() {
-  const d = new Date(), c = citacaoAgora(d);
-  const i = c.t.indexOf(c.d);
+  const d = new Date(), c = citacaoAgora(d, citacoesComTrechos());
+  const i = c.d ? c.t.indexOf(c.d) : -1;
   const txt = i < 0 ? esc(c.t) : esc(c.t.slice(0, i)) + '<strong class="accent">' + esc(c.d) + '</strong>' + esc(c.t.slice(i + c.d.length));
   return '<p class="label row between"><span>Que horas são</span><span class="fed" style="font-size:15px;letter-spacing:0">' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + '</span></p>' +
-    (c.r ? '<p style="margin:0;font-size:18px;line-height:1.4">' + txt + '</p>'
+    (c.r && !c.proprio ? '<p style="margin:0;font-size:18px;line-height:1.4">' + txt + '</p>'
          : '<blockquote class="it" style="margin:0;font-size:18px;line-height:1.4">“' + txt + '”</blockquote>') +
-    '<p class="small muted">' + esc(c.autor + ', ' + c.obra + ' (' + c.ano + ')') + (c.r ? ' · resumo nosso, obra protegida' : c.tr ? ' · tradução nossa' : '') + '</p>';
+    (c.proprio && c.orig ? '<p class="small it muted" style="margin:0">' + esc(c.orig) + '</p>' : '') +
+    '<p class="small muted">' + esc(c.autor + ', ' + c.obra + ' (' + c.ano + ')') + (c.proprio ? ' · trecho importado por você' + (c.r ? ', obra protegida' : '') : c.r ? ' · resumo nosso, obra protegida' : c.tr ? ' · tradução nossa' : '') + '</p>';
 }
 // ---------- MÊS ----------
 function vMes(ano, mes, sel) {
@@ -345,6 +346,10 @@ function vArquivo(persistiu) {
     '<section class="card"><h2>Backup</h2><p>' + (sb == null ? 'Nenhum backup ainda.' : 'Último backup: ' + (sb === 0 ? 'hoje' : 'há ' + sb + ' dias') + '.') + (sb != null && sb >= 14 ? ' <span class="accent">Está na hora de outro.</span>' : '') + '</p>' +
     '<button class="btn" data-a="exportar">Exportar tudo (JSON)</button><p class="small muted">No iPhone, escolha “Salvar em Arquivos” e guarde no iCloud Drive.</p>' +
     '<label class="btn ghost" style="position:relative">Importar um backup<input type="file" accept="application/json,.json" data-a="importar" style="position:absolute;inset:0;opacity:0"></label><p class="small muted">Importar substitui tudo o que está no app pelo conteúdo do arquivo.</p></section>' +
+    '<section class="card"><h2>Relógio literário: seus trechos</h2><p>' + ((S.trechos || []).length ? (S.trechos.length + ' trecho' + (S.trechos.length > 1 ? 's' : '') + ' importado' + (S.trechos.length > 1 ? 's' : '') + '.') : 'Nenhum trecho importado.') + '</p>' +
+    '<label class="btn ghost" style="position:relative">Importar trechos (CSV)<input type="file" accept=".csv,text/csv,text/plain" data-a="importar-trechos" style="position:absolute;inset:0;opacity:0"></label>' +
+    '<p class="small muted">Baixe a planilha “horas final” em CSV e cole o trecho original na coluna TRECHO (e, se quiser, a tradução na coluna TRADUÇÃO). Onde houver um trecho seu, o relógio mostra o trecho no lugar do resumo. Os trechos ficam só neste aparelho e não vão para o site; entram no backup.</p>' +
+    ((S.trechos || []).length ? '<button class="btn ghost" data-a="apagar-trechos">Apagar os trechos importados</button>' : '') + '</section>' +
     '<section class="card"><h2>Planilhas</h2><button class="btn ghost" data-a="csv-peso">Peso (CSV)</button><button class="btn ghost" data-a="csv-leitura">Leitura (CSV)</button><p class="small muted">Abrem no LibreOffice do Linux.</p></section>' +
     '<section class="card"><h2>Armazenamento</h2><p>' + (persistiu === true ? 'O navegador marcou os dados como persistentes.' : persistiu === false ? 'O navegador não confirmou o armazenamento persistente. Faça backups com frequência.' : 'Verificando…') + '</p>' +
     '<label class="f">Cidade do diário<input type="text" data-campo="cidade" value="' + esc(S.ajustes.lugar) + '"></label></section>' +
