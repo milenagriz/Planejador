@@ -1,5 +1,5 @@
 // Guarda os arquivos do app no aparelho para abrir sem internet.
-const CACHE = 'planejador-v4';
+const CACHE = 'planejador-v5';
 const ARQUIVOS = [
   "./",
   "css/app.css",

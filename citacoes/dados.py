@@ -22,6 +22,20 @@ OBRAS = {
  "baskerville": ("Arthur Conan Doyle", "O cão dos Baskerville", 1902, "The-Hound-of-the-Baskervilles_2852"),
  "crime": ("Fiódor Dostoiévski", "Crime e castigo", 1866, "Crime-and-Punishment_2554"),
  "fantasma": ("Gaston Leroux", "O fantasma da ópera", 1910, "The-Phantom-of-the-Opera_175"),
+ "meianoite": ("Machado de Assis", "Histórias da meia-noite", 1873, "pt.wikisource: As bodas de Luís Duarte (fac-símile Garnier, 1873)"),
+ "cortico": ("Aluísio Azevedo", "O cortiço", 1890, "O-Cortico_69187"),
+ "policarpo": ("Lima Barreto", "Triste fim de Policarpo Quaresma", 1915, "Triste-Fim-de-Polycarpo-Quaresma_67535"),
+ "sintra": ("Eça de Queirós e Ramalho Ortigão", "O mistério da estrada de Sintra", 1870, "O-Mysterio-da-Estrada-de-Cintra_20574"),
+ "bernardo": ("Graciliano Ramos", "S. Bernardo", 1934, "pt.wikisource: S. Bernardo (Ariel, 1934), p. 178"),
+ "volta": ("Jules Verne", "A volta ao mundo em 80 dias", 1872, "Le-tour-du-monde-en-quatre-vingts-jours_800 (francês)"),
+ "lua": ("Jules Verne", "Ao redor da Lua", 1870, "Autour-de-la-Lune_4717 (francês)"),
+ "pedra": ("Wilkie Collins", "A pedra da lua", 1868, "The-Moonstone_155"),
+ "metamorfose": ("Franz Kafka", "A metamorfose", 1915, "Die-Verwandlung_22367 (alemão)"),
+ "aventuras": ("Arthur Conan Doyle", "As aventuras de Sherlock Holmes", 1892, "The-Adventures-of-Sherlock-Holmes_1661"),
+ "drood": ("Charles Dickens", "O mistério de Edwin Drood", 1870, "The-Mystery-of-Edwin-Drood_564"),
+ "esperancas": ("Charles Dickens", "Grandes esperanças", 1861, "Great-Expectations_1400"),
+ "dalloway": ("Virginia Woolf", "Mrs Dalloway", 1925, "Mrs.-Dalloway_71865"),
+ "ulisses": ("James Joyce", "Ulisses", 1922, "Ulysses_4300"),
 }
 
 C = [
@@ -123,7 +137,6 @@ C = [
  ("21:00","bras","Vaguei pelas ruas e recolhi-me ás nove horas.","ás nove horas",None),
  ("21:00","dorian","Estou esperando por você na sua biblioteca desde as nove horas.","desde as nove horas","I have been waiting for you in your library ever since nine o'clock."),
  ("21:30","baskerville","Ele me chamou às nove e meia na Trafalgar Square.","às nove e meia","He hailed me at half-past nine in Trafalgar Square."),
- ("09:45","semdata","São nove horas e tres quartos.","nove horas e tres quartos","São nove horas e tres quartos"),
  # 22h
  ("22:00","quincas","a segunda é que, todas as noites, ás dez horas, fitasse o Cruzeiro, elle o fitaria tambem, e os pensamentos de ambos iriam achar-se alli juntos, intimos, entre Deus e os homens.","ás dez horas",None),
  ("22:00","semdata","Foi o caso que, na vespera, perto das dez horas da noite, encontrara no Rocio uma dama vestida com simplicidade, vistosa de corpo, e muito embrulhada n'um chale grande.","perto das dez horas da noite",None),
@@ -137,4 +150,70 @@ C = [
  ("23:30","baskerville","Holmes, são onze e meia agora e eu vou voltar direto para o meu hotel.","onze e meia","Holmes, it’s half-past eleven now and I am going back right away to my hotel."),
  ("23:45","dracula","Era exatamente um quarto para a meia-noite quando entramos no cemitério, pulando o muro baixo.","um quarto para a meia-noite","It was just a quarter before twelve o'clock when we got into the churchyard over the low wall."),
  ("23:45","fantasma","O relógio da igreja tinha batido quinze para a meia-noite.","quinze para a meia-noite","The church-clock had struck a quarter to twelve"),
+]
+
+# Rodadas 1 e 2 da pesquisa (14/12/2026): trechos conferidos no texto original.
+# Verne traduzido do francês e Kafka do alemão; o original fica no último campo.
+C += [
+ ("09:45","semdata","São nove horas e tres quartos.","nove horas e tres quartos","São nove horas e tres quartos"),
+ # Machado, "As bodas de Luís Duarte"
+ ("18:15","meianoite","Eram seis horas e um quarto; nada de carros; algumas pessoas ja estavam impacientes.","seis horas e um quarto",None),
+ ("18:20","meianoite","Ás seis e vinte minutos ouviu-se um rumor de rodas; Rodrigo correu á janella: era um tilbury.","Ás seis e vinte minutos",None),
+ ("18:25","meianoite","Ás seis e vinte e cinco minutos todos suppozeram ouvir o rumor dos carros.","Ás seis e vinte e cinco minutos",None),
+ ("18:38","meianoite","Ás seis horas e trinta e oito minutos appareceram os carros.","Ás seis horas e trinta e oito minutos",None),
+ # Aluísio Azevedo, O cortiço
+ ("03:30","cortico","Tres e meia da madrugada. «Parecia impossivel!»","Tres e meia da madrugada",None),
+ ("04:00","cortico","Mourejava a valer, mas de cara alegre; ás quatro da madrugada estava já na faina de todos os dias, aviando o café para os freguezes.","ás quatro da madrugada",None),
+ ("05:00","cortico","Eram cinco horas da manhã e o cortiço acordava, abrindo, não os olhos, mas a sua infinidade de portas e janellas alinhadas.","Eram cinco horas da manhã",None),
+ ("12:00","cortico","Meio dia em ponto. O sol estava a pino; tudo reverberava á luz irreconciliavel de dezembro, n'um dia sem nuvens.","Meio dia em ponto",None),
+ # Lima Barreto
+ ("15:40","policarpo","Não gastava nesses passos nem mesmo uma hora, de fórma que, ás 3 e 40, por ahi assim, tomava o bonde, sem erro de um minuto.","ás 3 e 40",None),
+ ("16:15","policarpo","Como de habito, Polycarpo Quaresma, mais conhecido por major Quaresma, bateu em casa ás 4 e 15 da tarde.","ás 4 e 15 da tarde",None),
+ ("16:30","policarpo","A vizinhança já lhe conhecia os habitos e tanto que, na casa do Capitão Claudio, onde era costume jantar-se ahi pelas quatro e meia, logo que o viam passar, a dona, gritava á criada: «Alice, olha que são horas; o Major Quaresma já passou».","ahi pelas quatro e meia",None),
+ # Machado, Quincas Borba
+ ("16:30","quincas","Mas não é tão tarde assim, continuou Rubião vendo o relogio; são quatro horas e meia.","são quatro horas e meia",None),
+ # Eça e Ortigão
+ ("03:30","sintra","Ora da minha casa, d'onde saiu ás tres, até casa d'elle, onde entrou ás tres e meia, o caminho que é longo, occupa justamente este espaço de tempo.","ás tres e meia",None),
+ ("19:15","sintra","Pude ver as horas no meu relogio. Eram sete e um quarto.","Eram sete e um quarto",None),
+ # Graciliano Ramos
+ ("01:30","bernardo","Uma pancada no relogio da sala de jantar. Que horas seriam? Meia? uma? uma e meia? ou metade de qualquer outra hora?","uma e meia",None),
+ # Verne, A volta ao mundo em 80 dias (do francês)
+ ("08:23","volta","Lá estavam todos os detalhes do serviço: o chá e as torradas das oito e vinte e três, a água para a barba das nove e trinta e sete, o penteado das dez menos vinte.","oito e vinte e três","tous les détails du service, le thé et les rôties de huit heures vingt-trois, l'eau pour la barbe de neuf heures trente-sept, la coiffure de dix heures moins vingt, etc."),
+ ("09:37","volta","Lá estavam todos os detalhes do serviço: o chá e as torradas das oito e vinte e três, a água para a barba das nove e trinta e sete, o penteado das dez menos vinte.","nove e trinta e sete","tous les détails du service, le thé et les rôties de huit heures vingt-trois, l'eau pour la barbe de neuf heures trente-sept, la coiffure de dix heures moins vingt, etc."),
+ ("09:40","volta","Lá estavam todos os detalhes do serviço: o chá e as torradas das oito e vinte e três, a água para a barba das nove e trinta e sete, o penteado das dez menos vinte.","dez menos vinte","tous les détails du service, le thé et les rôties de huit heures vingt-trois, l'eau pour la barbe de neuf heures trente-sept, la coiffure de dix heures moins vingt, etc."),
+ ("11:22","volta","— Que horas são no seu relógio? — Onze e vinte e dois, respondeu Passepartout, tirando das profundezas do bolso do colete um enorme relógio de prata.","Onze e vinte e dois","--Quelle heure avez-vous? --Onze heures vingt-deux, répondit Passepartout, en tirant des profondeurs de son gousset une énorme montre d'argent."),
+ ("11:29","volta","Portanto, a partir deste momento, onze e vinte e nove da manhã desta quarta-feira, 2 de outubro de 1872, o senhor está a meu serviço.","onze e vinte e nove da manhã","Donc, à partir de ce moment, onze heures vingt-neuf du matin, ce mercredi 2 octobre 1872, vous êtes à mon service."),
+ ("19:25","volta","Às sete e vinte e cinco, Phileas Fogg, depois de ganhar uns vinte guinéus no uíste, despediu-se de seus honrados colegas e deixou o Reform-Club.","Às sete e vinte e cinco","À sept heures vingt-cinq, Phileas Fogg, après avoir gagné une vingtaine de guinées au whist, prit congé de ses honorables collègues, et quitta le Reform-Club."),
+ ("20:20","volta","Às oito e vinte, o cabriolé parou diante do portão da estação.","Às oito e vinte","À huit heures vingt, le cab s'arrêta devant la grille de la gare."),
+ ("20:40","volta","Às oito e quarenta, Phileas Fogg e seu criado tomaram lugar no mesmo compartimento. Às oito e quarenta e cinco, ouviu-se um apito, e o trem se pôs em marcha.","Às oito e quarenta","À huit heures quarante, Phileas Fogg et son domestique prirent place dans le même compartiment. À huit heures quarante-cinq, un coup de sifflet retentit, et le train se mit en marche."),
+ ("20:45","volta","Às oito e quarenta, Phileas Fogg e seu criado tomaram lugar no mesmo compartimento. Às oito e quarenta e cinco, ouviu-se um apito, e o trem se pôs em marcha.","Às oito e quarenta e cinco","À huit heures quarante, Phileas Fogg et son domestique prirent place dans le même compartiment. À huit heures quarante-cinq, un coup de sifflet retentit, et le train se mit en marche."),
+ ("20:45","volta","Devo estar de volta a Londres, neste mesmo salão do Reform-Club, no sábado, 21 de dezembro, às oito e quarenta e cinco da noite.","às oito e quarenta e cinco da noite","je devrai être de retour à Londres, dans ce salon même du Reform-Club, le samedi 21 décembre, à huit heures quarante-cinq du soir"),
+ # Verne, Ao redor da Lua (do francês)
+ ("01:17","lua","Naquele momento (era uma hora e dezessete minutos da manhã), o tenente Bronsfield se preparava para deixar o quarto de vigia e voltar à cabine, quando sua atenção foi atraída por um silvo distante e totalmente inesperado.","uma hora e dezessete minutos da manhã","En ce moment--il était une heure dix-sept minutes du matin--le lieutenant Bronsfield se disposait à quitter le quart et à regagner sa cabine, quand son attention fut attirée par un sifflement lointain et tout à fait inattendu."),
+ ("22:37","lua","— Sim, respondeu Nicholl. Dez horas, trinta e sete minutos e seis segundos.","Dez horas, trinta e sete minutos","--Oui, répondit Nicholl. Dix heures trente-sept minutes et six secondes."),
+ # Wilkie Collins
+ ("01:25","pedra","A cabeça dele caiu sobre as almofadas do sofá. Era então uma e vinte e cinco.","uma e vinte e cinco","His head fell on the sofa cushions. It was then twenty-five minutes past one o'clock."),
+ # Kafka (do alemão)
+ ("06:45","metamorfose","— Gregor — chamou alguém (era a mãe) —, são quinze para as sete. Você não ia viajar?","quinze para as sete","»Gregor,« rief es – es war die Mutter –, »es ist dreiviertel sieben. Wolltest du nicht wegfahren?«"),
+ ("07:10","metamorfose","Logo teria de se decidir de vez, pois faltavam cinco minutos para as sete e quinze, quando tocaram a campainha da porta.","faltavam cinco minutos para as sete e quinze","denn es war in fünf Minuten einviertel acht, -- als es an der Wohnungstür läutete."),
+ ("07:15","metamorfose","Antes que o relógio bata sete e quinze, preciso de qualquer jeito ter saído da cama por completo.","bata sete e quinze","»Ehe es einviertel acht schlägt, muß ich unbedingt das Bett vollständig verlassen haben."),
+ # Stoker
+ ("06:46","dracula","Saí de Munique às 8h35 da noite, em 1º de maio, e cheguei a Viena cedo na manhã seguinte; devia ter chegado às 6h46, mas o trem atrasou uma hora.","às 6h46","Left Munich at 8:35 P. M., on 1st May, arriving at Vienna early next morning; should have arrived at 6:46, but train was an hour late."),
+ ("20:35","dracula","Saí de Munique às 8h35 da noite, em 1º de maio, e cheguei a Viena cedo na manhã seguinte; devia ter chegado às 6h46, mas o trem atrasou uma hora.","às 8h35 da noite","Left Munich at 8:35 P. M., on 1st May, arriving at Vienna early next morning; should have arrived at 6:46, but train was an hour late."),
+ ("13:20","dracula","Ele vai levar tempo para chegar aqui (veja, é uma e vinte) e ainda falta um bocado até que possa vir, por mais depressa que venha.","é uma e vinte","It will take him time to arrive here--see, it is twenty minutes past one--and there are yet some times before he can hither come, be he never so quick."),
+ # Conan Doyle
+ ("07:15","aventuras","Como o relógio sobre a lareira me mostrava que eram apenas sete e quinze, pisquei para ele com alguma surpresa, e talvez com um pouco de ressentimento, pois eu mesmo era regrado nos meus hábitos.","apenas sete e quinze","as the clock on the mantelpiece showed me that it was only a quarter-past seven, I blinked up at him in some surprise, and perhaps just a little resentment, for I was myself regular in my habits."),
+ ("23:15","aventuras","Há um trem de Paddington que o deixaria lá por volta das 11h15.","por volta das 11h15","There is a train from Paddington which would bring you there at about 11:15."),
+ # Dickens
+ ("14:20","drood","— Acertei o seu relógio para as duas e vinte, Mr. Drood. Recomendo que não o deixe parar, senhor.","as duas e vinte","Twenty minutes past two, Mr. Drood, I set your watch at. Let me recommend you not to let it run down, sir."),
+ ("08:40","esperancas","Vi que o relógio dela tinha parado às vinte para as nove, e que um relógio da sala tinha parado às vinte para as nove.","às vinte para as nove","saw that her watch had stopped at twenty minutes to nine, and that a clock in the room had stopped at twenty minutes to nine."),
+ # Woolf
+ ("11:30","dalloway","Os últimos tremores da grande voz retumbante ainda sacudiam o ar em volta dele; a meia hora; ainda cedo; só onze e meia ainda.","só onze e meia ainda","Still the last tremors of the great booming voice shook the air round him; the half-hour; still early; only half-past eleven still."),
+ ("11:30","dalloway","Não, são exatamente onze e meia, ela diz.","exatamente onze e meia","No, it is precisely half-past eleven, she says."),
+ ("11:45","dalloway","Enquanto ele estava sentado, sorrindo para o morto de terno cinza, bateu o quarto: quinze para o meio-dia.","quinze para o meio-dia","As he sat smiling at the dead man in the grey suit the quarter struck--the quarter to twelve."),
+ ("12:00","dalloway","Era meio-dia em ponto; meio-dia pelo Big Ben, cuja badalada se espalhou pela parte norte de Londres.","meio-dia em ponto","It was precisely twelve o'clock; twelve by Big Ben; whose stroke was wafted over the northern part of London"),
+ ("13:30","dalloway","Um relógio comercial, pendurado sobre uma loja da Oxford Street, anunciou, cordial e fraterno, como se fosse um prazer para os senhores Rigby e Lowndes dar a informação de graça, que era uma e meia.","que era uma e meia","a commercial clock, suspended above a shop in Oxford Street, announced, genially and fraternally, as if it were a pleasure to Messrs. Rigby and Lowndes to give the information gratis, that it was half-past one."),
+ # Joyce
+ ("16:30","ulisses","Engraçado, meu relógio parou às quatro e meia.","parou às quatro e meia","Funny my watch stopped at half past four."),
+ ("20:00","ulisses","Ele disse que sentia muito, o relógio dele tinha parado, mas achava que já devia passar das oito, porque o sol tinha se posto.","passar das oito","he said he was very sorry his watch was stopped but he thought it must be after eight because the sun was set."),
 ]
