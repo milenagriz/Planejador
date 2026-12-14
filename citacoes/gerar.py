@@ -12,7 +12,7 @@ if erros: raise SystemExit('\n'.join(erros))
 C = sorted(C, key=lambda c: c[0])  # a busca da hora exige ordem crescente
 obras = {k: {'autor': v[0], 'obra': v[1], 'ano': v[2]} for k, v in OBRAS.items()}
 # Obras escritas em português: texto na grafia da edição; as demais são tradução nossa.
-PT = {'bras', 'quincas', 'casmurro', 'esau', 'aires', 'semdata', 'serras', 'meianoite', 'cortico', 'policarpo', 'sintra', 'bernardo'}
+PT = {'bras', 'quincas', 'casmurro', 'esau', 'aires', 'semdata', 'serras', 'meianoite', 'cortico', 'policarpo', 'sintra', 'bernardo', 'luva'}
 cit = [{'h': h, 'o': o, 't': t, 'd': d, 'tr': 0 if o in PT else 1} for h, o, t, d, orig in C]
 js_path = os.path.join(aqui, '..', 'js', 'horas.js')
 antigo = open(js_path, encoding='utf-8').read()

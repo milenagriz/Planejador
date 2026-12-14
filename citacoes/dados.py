@@ -36,6 +36,13 @@ OBRAS = {
  "esperancas": ("Charles Dickens", "Grandes esperanças", 1861, "Great-Expectations_1400"),
  "dalloway": ("Virginia Woolf", "Mrs Dalloway", 1925, "Mrs.-Dalloway_71865"),
  "ulisses": ("James Joyce", "Ulisses", 1922, "Ulysses_4300"),
+ "sonho": ("William Shakespeare", "Sonho de uma noite de verão", 1600, "A-Midsummer-Night-s-Dream_1514"),
+ "jude": ("Thomas Hardy", "Jude, o obscuro", 1895, "Jude-the-Obscure_153"),
+ "jogador": ("Fiódor Dostoiévski", "O jogador", 1866, "The-Gambler_2197 (trad. Garnett)"),
+ "subsolo": ("Fiódor Dostoiévski", "Memórias do subsolo", 1864, "Notes-from-the-Underground_600 (trad. Garnett)"),
+ "luva": ("Machado de Assis", "A mão e a luva", 1874, "A-Mao-e-A-Luva_53101"),
+ "austen": ("Jane Austen", "Amor e amizade e outros escritos de juventude", 1790, "Love-and-Freindship_1212"),
+ "quixote": ("Miguel de Cervantes", "Dom Quixote", 1605, "Don-Quijote_2000 (espanhol)"),
 }
 
 C = [
@@ -216,4 +223,40 @@ C += [
  # Joyce
  ("16:30","ulisses","Engraçado, meu relógio parou às quatro e meia.","parou às quatro e meia","Funny my watch stopped at half past four."),
  ("20:00","ulisses","Ele disse que sentia muito, o relógio dele tinha parado, mas achava que já devia passar das oito, porque o sol tinha se posto.","passar das oito","he said he was very sorry his watch was stopped but he thought it must be after eight because the sun was set."),
+]
+
+# Rodada 3 (14/12/2026): livros da estante da Milena em domínio público, conferidos no texto integral.
+C += [
+ ("00:00","sonho","A língua de ferro da meia-noite já contou doze.","meia-noite","The iron tongue of midnight hath told twelve."),
+ # Hardy
+ ("03:00","jude","Como Jude tinha de se levantar às três da manhã para aquecer o forno e preparar o pão que entregava mais tarde, era obrigado a ir para a cama logo depois de pôr o fermento.","às três da manhã","As Jude had to get up at three o'clock in the morning to heat the oven, and mix and set in the bread that he distributed later in the day, he was obliged to go to bed at night immediately after laying the sponge"),
+ ("06:30","jude","Às seis e meia, hora marcada com o açougueiro, a água ferveu, e a mulher de Jude desceu a escada.","Às seis e meia","At half-past six, the time of appointment with the butcher, the water boiled, and Jude's wife came downstairs."),
+ ("08:40","jude","Às vinte para as nove ela atravessou, com um chapéu leve jogado na cabeça, e ele a observou como a uma curiosidade.","Às vinte para as nove","At twenty minutes to nine she did cross, a light hat tossed on her head; and he watched her as a curiosity."),
+ ("12:30","jude","Por volta do meio-dia e meia ouviram-se passos no cascalho lá fora.","meio-dia e meia","About half-past twelve there came footsteps on the gravel without."),
+ ("21:15","jude","Às nove e quinze as setenta se levantaram para cantar o hino da noite e depois se ajoelharam para as orações.","Às nove e quinze","At a quarter past nine the seventy stood up to sing the \u201cEvening Hymn,\u201d and then knelt down to prayers."),
+ ("22:35","jude","Ela olhou o relógio. Eram vinte e cinco para as onze.","vinte e cinco para as onze","She looked at the clock. It was twenty-five minutes to eleven."),
+ ("23:45","jude","Quando Phillotson subiu, cansado da trabalheira das listas de presença, eram quinze para a meia-noite.","quinze para a meia-noite","When Phillotson arrived upstairs, weary with the drudgery of the attendance-numbers, it was a quarter to twelve o'clock."),
+ ("00:55","jude","Era quase uma da manhã quando as folhas, as capas e as encadernações de Jeremy Taylor, Butler, Doddridge, Paley, Pusey, Newman e os demais viraram cinzas.","quase uma da manhã","It was nearly one o'clock in the morning before the leaves, covers, and binding of Jeremy Taylor, Butler, Doddridge, Paley, Pusey, Newman and the rest had gone to ashes"),
+ ("01:55","jude","Ele esqueceu o tempo e o lugar e, quando voltou a si e subiu para descansar, eram quase duas horas.","quase duas horas","He forgot time and place, and when he remembered himself and ascended to rest it was nearly two o'clock."),
+ # Dostoiévski, O jogador
+ ("07:00","jogador","Deviam ser umas sete da manhã quando acordei.","umas sete da manhã","It must have been about seven o'clock in the morning when I awoke."),
+ ("13:00","jogador","Todos os dias ela entrava no cassino à uma hora em ponto e saía às duas, jogando exatamente uma hora.","à uma hora em ponto","everyday, she entered the Casino at one o'clock precisely, and departed at two\u2014thus playing for exactly one hour."),
+ ("20:30","jogador","— E que horas são agora? — Oito e meia.","Oito e meia","\u201cAnd what is the time now?\u201d \u201cHalf-past eight.\u201d"),
+ ("21:30","jogador","— O próximo trem sai às 9h30, madame — intervim, para conter a agitação dela.","às 9h30","\u201cThe next train leaves at 9:30, Madame,\u201d I interposed, with a view to checking her agitation."),
+ ("23:00","jogador","Agora são onze da noite, e estou sentado no meu quarto, pensando.","onze da noite","The time is now eleven o'clock in the evening, and I am sitting in my room and thinking."),
+ ("23:15","jogador","Eram onze e quinze quando entrei no cassino num estado de esperança (e, ao mesmo tempo, de agitação) como nunca tinha sentido.","onze e quinze","The time was a quarter past eleven o'clock when I entered the Casino in such a state of hope (though, at the same time, of agitation) as I had never before experienced."),
+ ("03:00","jogador","Aluguei um quarto, tranquei-me nele e fiquei contando o meu dinheiro até as três da manhã.","até as três da manhã","I went and hired a room, I shut myself up in it, and sat counting my money until three o'clock in the morning."),
+ # Dostoiévski, Memórias do subsolo
+ ("02:00","subsolo","Em algum lugar atrás de um biombo, um relógio começou a chiar, como se algo o oprimisse, como se alguém o estivesse estrangulando. Depois de um chiado longo demais veio uma badalada estridente, feia e rápida, como se alguém saltasse de repente para a frente. Bateram duas.","Bateram duas","Somewhere behind a screen a clock began wheezing, as though oppressed by something, as though someone were strangling it. After an unnaturally prolonged wheezing there followed a shrill, nasty, and as it were unexpectedly rapid, chime\u2014as though someone were suddenly jumping forward. It struck two."),
+ ("16:00","subsolo","Às vezes, nos feriados, eu passeava pelo lado ensolarado da Nevski por volta das quatro da tarde.","por volta das quatro da tarde","Sometimes on holidays I used to stroll along the sunny side of the Nevsky about four o'clock in the afternoon."),
+ ("17:25","subsolo","Eram só cinco e vinte e cinco.","cinco e vinte e cinco","It was only twenty-five minutes past five."),
+ # Machado, A mão e a luva
+ ("00:00","luva","Meia noite estava a pingar; uma pessoa descia de um tibury e batia-lhe á porta.","Meia noite estava a pingar",None),
+ ("00:50","luva","--Faz mal, elle é o relogio da vida. Quem o não consulta, anda naturalmente fóra do tempo. Mas que vejo! continuou Mrs. Oswald deitando os olhos para o reloginho de Guiomar. Naquelle outro relogio faltam dez minutos para uma hora!","faltam dez minutos para uma hora",None),
+ ("12:00","luva","A aurora para os dous academicos coincidiu com as badaladas do meio dia, o que não admira, pois só adormeceram quando ella começava a apagar as estrellas.","as badaladas do meio dia",None),
+ ("21:00","luva","Eram nove horas da noite; Luiz Alves recolhia-se para casa, justamente no occasião em que Estevão o ia procurar; encontraram-se á porta.","Eram nove horas da noite",None),
+ # Austen
+ ("21:55","austen","Quando chegamos a Ashburnham, eram quase dez horas, uma hora e meia mais tarde do que nos tinham pedido; mas Lady Greville é elegante demais (ou se julga assim) para ser pontual.","quase dez horas","When we arrived at Ashburnham, it was nearly ten o'clock, which was an hour and a half later than we were desired to be there; but Lady Greville is too fashionable (or fancies herself to be so) to be punctual."),
+ # Cervantes
+ ("15:00","quixote","O calor, e o dia em que lá chegaram, eram desses do mês de agosto, quando naquelas bandas o ardor costuma ser muito grande; a hora, três da tarde.","três da tarde","El calor, y el día que allí llegaron, era de los del mes de agosto, que por aquellas partes suele ser el ardor muy grande; la hora, las tres de la tarde"),
 ]
