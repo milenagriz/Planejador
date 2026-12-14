@@ -123,7 +123,7 @@ C = [
  ("21:00","bras","Vaguei pelas ruas e recolhi-me ás nove horas.","ás nove horas",None),
  ("21:00","dorian","Estou esperando por você na sua biblioteca desde as nove horas.","desde as nove horas","I have been waiting for you in your library ever since nine o'clock."),
  ("21:30","baskerville","Ele me chamou às nove e meia na Trafalgar Square.","às nove e meia","He hailed me at half-past nine in Trafalgar Square."),
- ("21:45","semdata","São nove horas e tres quartos.","nove horas e tres quartos","São nove horas e tres quartos"),
+ ("09:45","semdata","São nove horas e tres quartos.","nove horas e tres quartos","São nove horas e tres quartos"),
  # 22h
  ("22:00","quincas","a segunda é que, todas as noites, ás dez horas, fitasse o Cruzeiro, elle o fitaria tambem, e os pensamentos de ambos iriam achar-se alli juntos, intimos, entre Deus e os homens.","ás dez horas",None),
  ("22:00","semdata","Foi o caso que, na vespera, perto das dez horas da noite, encontrara no Rocio uma dama vestida com simplicidade, vistosa de corpo, e muito embrulhada n'um chale grande.","perto das dez horas da noite",None),
