@@ -590,3 +590,47 @@ R += [
 ]
 OBRAS['copperfield'] = ("Charles Dickens", "David Copperfield", 1850, "David-Copperfield_766")
 C += [("00:00","copperfield","Para começar minha vida pelo começo, registro que nasci (pelo que me contaram e acredito) numa sexta-feira, à meia-noite. Notou-se que o relógio começou a bater e eu comecei a chorar ao mesmo tempo.","à meia-noite","To begin my life with the beginning of my life, I record that I was born (as I have been informed and believe) on a Friday, at twelve o’clock at night. It was remarked that the clock began to strike, and I began to cry, simultaneously.")]
+
+# Rodada 7: Internet Archive (archive.org), textos em português em domínio público, 14/12/2026
+OBRAS.update({
+ 'tragedia': ('Eça de Queirós', 'A tragédia da rua das Flores', 1980, 'archive.org: a-tragedia-da-rua-das-flores-eca-de-queiros-lusolivros (escrita c. 1877-78, publicada em 1980)'),
+ 'foz': ('Camilo Castelo Branco', 'Scenas da Foz', 1857, 'Scenas-da-Foz_28310 + archive.org: solemniaverbaul00brangoog'),
+ 'minas': ('H. Rider Haggard, trad. de Eça de Queirós', 'As minas de Salomão', 1891, 'As-Minas-de-Salomao_22015'),
+ 'cruelamor': ('Júlia Lopes de Almeida', 'Cruel amor', 1911, 'archive.org: cruel-amor'),
+ 'mulherfatal': ('Camilo Castelo Branco', 'A mulher fatal', 1870, 'archive.org: amulherfatal00brangoog (ed. 1902)'),
+ 'coracao': ('Camilo Castelo Branco', 'Coração, cabeça e estomago', 1862, 'archive.org: coraocabeaeesto00brangoog (ed. 1907)'),
+ 'felicidade': ('Camilo Castelo Branco', 'Onde está a felicidade?', 1856, 'archive.org: ondeestafelicida00cast (ed. 1905)'),
+ 'lagrimas': ('Camilo Castelo Branco', 'Abençoadas lagrimas!', 1861, 'archive.org: theatroc03castuoft (Theatro, vol. 3, ed. 1908)'),
+ 'pasquinadas': ('Fialho de Almeida', 'Pasquinadas', 1890, 'archive.org: pasquinadasjorna00almeuoft (ed. 1904)'),
+ 'pescadores': ('Raul Brandão', 'Os pescadores', 1923, 'archive.org: os-pescadores-neolivros'),
+ 'presidente': ('Monteiro Lobato', 'O presidente negro', 1926, 'archive.org: o-choque-das-racas'),
+ 'diarioexercito': ('Visconde de Taunay', 'Diario do exercito (Campanha do Paraguay)', 1870, 'archive.org: campanhadoparagu00taun (Typographia Nacional, 1870) + diario-do-exercito (ed. 1958)'),
+ 'homemcelebre': ('Machado de Assis', 'Um homem célebre', 1888, 'pt.wikisource: Um homem célebre + archive.org: contos-de-machado-de-assis'),
+ 'asemana': ('Machado de Assis', 'A semana (crônicas)', 1894, 'archive.org: aSemanaMachado (Nova Aguilar, 1994)'),
+ 'luva': ('Machado de Assis', 'Hoje avental, amanhã luva', 1860, 'archive.org: aventalLuva'),
+ 'genealogicas': ('João Carlos Feo Cardoso de Castello Branco e Torres', 'Memorias historico-genealogicas dos duques portuguezes do seculo XIX', 1883, 'archive.org: memoriashistori00baengoog'),
+})
+C += [
+ ('13:45', 'amaro', 'O doutor puxou o seu cebolão. — Um quarto para as duas. Sê breve.', 'Um quarto para as duas', None),
+ ('13:45', 'tragedia', 'O rendez-vous era para as duas horas, mas era uma hora e três quartos e Camilo não aparecera.', 'uma hora e três quartos', None),
+ ('10:25', 'foz', 'Perfilei-me na praia, eram dez horas e vinte e cinco minutos. O coração dava-me cambalhotas no peito, quando a vanguarda de D. Vicencia, composta de paspalhões, appareceu na calçada.', 'dez horas e vinte e cinco minutos', None),
+ ('12:27', 'foz', 'No dia seguinte, fui obrigado pelo meu amigo a praticar o escandalo de acordar ao meio dia e vinte e sete minutos.', 'meio dia e vinte e sete minutos', None),
+ ('04:15', 'perdicao', 'Ás quatro horas e um quarto acordou a natureza toda em hymnos e acclamações ao radiar da alva.', 'quatro horas e um quarto', None),
+ ('14:40', 'minas', "Era o eclipse que elle descobrira na vespera, folheando o almanach (o Livro de Bordo), e que n'esse dia, ás duas e quarenta minutos, devia ser visivel em toda a Africa.", 'ás duas e quarenta minutos', None),
+ ('02:23', 'cruelamor', '— Li até a uma hora, só... — Até ás duas horas e vinte e tres minutos. Eram duas horas e vinte e tres minutos quando você apagou a vela. Olhei para o relogio — para saber.', 'duas horas e vinte e tres minutos', None),
+ ('04:10', 'mulherfatal', 'Á\'s quatro horas e dez minutos, um pouco antes de amanhecer, já quando o morrão dos candieiros apagados fumegava o seu fétido de purgueira, abriu-se a janella, a escada desenrolou-se, o homem desceu.', 'quatro horas e dez minutos', None),
+ ('00:15', 'coracao', "E' meia noite e um quarto no relógio da Lapa. A casta lua dá a sua luz poética a muitas impudicicias, e tolera o escândalo resignada.", 'meia noite e um quarto', None),
+ ('20:15', 'felicidade', '— A esse respeito, falaremos depois do theatro... São oito horas e um quarto. Até logo.', 'oito horas e um quarto', None),
+ ('10:12', 'lagrimas', 'D. Augusta — Pois não te demores, Jorge. São dez e doze minutos. A pontualidade é prova de fina educação com os homens, e de primor de coração com as mulheres.', 'dez e doze minutos', None),
+ ('16:20', 'pasquinadas', 'Ás quatro e vinte desço á gare de Saint-Lazare, onde encontrei minha mãe, que me pediu para ir comprar os bilhetes.', 'quatro e vinte', None),
+ ('04:45', 'pescadores', 'Manhã. Primeira ida ao mar das quatro e quarenta e cinco minutos. Um serouqueiro do sul que envolveu de bruma a noite acaba de desaparecer.', 'quatro e quarenta e cinco minutos', None),
+ ('13:14', 'presidente', '— O senhor Ayrton, por exemplo, é um momento consciente da determinação universal ás 13 horas e 14 minutos do dia 3 de janeiro do ano de 1926.', '13 horas e 14 minutos', None),
+ ('05:50', 'diarioexercito', "A's 5 horas e 50 minutos da manhã, fez-se signal de marcha e, depois de passados banhados e picadas, seguirão os carros de artilharia e bagagens por um caminho e a infantaria por outro.", '5 horas e 50 minutos da manhã', None),
+ ('12:15', 'diarioexercito', 'Ao meio dia e um quarto, deu-se o toque de avançar, tomando então a frente o 1.° corpo de exercito.', 'meio dia e um quarto', None),
+ ('04:05', 'homemcelebre', 'Foi a única pilhéria que disse em toda a vida, e era tempo, porque expirou na madrugada seguinte, às quatro horas e cinco minutos, bem com os homens e mal consigo mesmo.', 'às quatro horas e cinco minutos', None),
+ ('10:53', 'asemana', 'Consultei o relógio; faltavam sete minutos para as onze, e ainda não começara o meu quarteirão.', 'faltavam sete minutos para as onze', None),
+ ('14:05', 'asemana', 'Para não ir mais longe, aqui está a sessão do dia 24 de março último, em que houve comissão geral. Principiou pela sessão ordinária, às duas horas e cinco minutos da tarde.', 'às duas horas e cinco minutos da tarde', None),
+ ('00:12', 'luva', 'BENTO (fora) — É meia-noite e doze minutos!', 'É meia-noite e doze minutos!', None),
+ ('13:02', 'genealogicas', 'D. Margarida Theodora de França e Faro, nasceu em Santarém pela uma hora e dois minutos da tarde de sabbado de Ramos 13 de abril de 1737.', 'uma hora e dois minutos da tarde', None),
+ ('07:45', 'genealogicas', 'E morreu pelas sete horas e três quartos da manhã de terça feira 19 de outubro de 1773: sepultou-se na egreja dos Olivaes.', 'sete horas e três quartos da manhã', None),
+]
