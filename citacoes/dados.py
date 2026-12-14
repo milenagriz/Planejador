@@ -252,7 +252,7 @@ C += [
  ("17:25","subsolo","Eram só cinco e vinte e cinco.","cinco e vinte e cinco","It was only twenty-five minutes past five."),
  # Machado, A mão e a luva
  ("00:00","luva","Meia noite estava a pingar; uma pessoa descia de um tibury e batia-lhe á porta.","Meia noite estava a pingar",None),
- ("00:50","luva","--Faz mal, elle é o relogio da vida. Quem o não consulta, anda naturalmente fóra do tempo. Mas que vejo! continuou Mrs. Oswald deitando os olhos para o reloginho de Guiomar. Naquelle outro relogio faltam dez minutos para uma hora!","faltam dez minutos para uma hora",None),
+ ("00:50","luva","— Faz mal, elle é o relogio da vida. Quem o não consulta, anda naturalmente fóra do tempo. Mas que vejo! continuou Mrs. Oswald deitando os olhos para o reloginho de Guiomar. Naquelle outro relogio faltam dez minutos para uma hora!","faltam dez minutos para uma hora",None),
  ("12:00","luva","A aurora para os dous academicos coincidiu com as badaladas do meio dia, o que não admira, pois só adormeceram quando ella começava a apagar as estrellas.","as badaladas do meio dia",None),
  ("21:00","luva","Eram nove horas da noite; Luiz Alves recolhia-se para casa, justamente no occasião em que Estevão o ia procurar; encontraram-se á porta.","Eram nove horas da noite",None),
  # Austen
