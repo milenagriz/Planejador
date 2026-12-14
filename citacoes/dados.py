@@ -43,6 +43,9 @@ OBRAS = {
  "luva": ("Machado de Assis", "A mão e a luva", 1874, "A-Mao-e-A-Luva_53101"),
  "austen": ("Jane Austen", "Amor e amizade e outros escritos de juventude", 1790, "Love-and-Freindship_1212"),
  "quixote": ("Miguel de Cervantes", "Dom Quixote", 1605, "Don-Quijote_2000 (espanhol)"),
+ "basilio": ("Eça de Queirós", "O primo Basílio", 1878, "O-Primo-Bazilio_42942"),
+ "perdicao": ("Camilo Castelo Branco", "Amor de perdição", 1862, "Amor-de-Perdicao_16425"),
+ "mulher_branco": ("Wilkie Collins", "A mulher de branco", 1860, "The-Woman-in-White_583"),
  "maias": ("Eça de Queirós", "Os Maias", 1888, "Os-Maias_40409"),
  "amaro": ("Eça de Queirós", "O crime do padre Amaro", 1875, "O-crime-do-padre-Amaro_31971"),
  "ateneu": ("Raul Pompeia", "O Ateneu", 1888, "O-Atheneu_68541"),
@@ -332,4 +335,25 @@ C += [
  # achados de dia, na mesma varredura
  ("12:50","esperancas","Faltavam só dez minutos para a uma, e começamos a procurar a fumaça do vapor.","dez minutos para a uma","By that time it wanted but ten minutes of one o'clock, and we began to look out for her smoke."),
  ("16:40","pedra","Eram vinte para as cinco quando paramos diante do banco, na Lombard Street.","vinte para as cinco","It was twenty minutes to five when we drew up before the bank in Lombard Street."),
+]
+
+# Rodada 5 (14/12/2026): das 10h às 11h, e o que a varredura achou à noite.
+C += [
+ ("10:15","dracula","Venha hoje pelo trem das dez e quinze, se puder pegá-lo. Posso recebê-lo a qualquer hora.","trem das dez e quinze","Come to-day by quarter-past ten train if you can catch it. Can see you any time you call."),
+ ("10:30","aires","Quem sabe se a esta hora (dez e meia da manhã) não estará ella em caza, com espanto da familia e da visinhança, deante do piano aberto, a começar alguma cousa que não toca ha muito?","dez e meia da manhã",None),
+ ("10:30","basilio","Mas ás dez e meia começou a estar nervosa: ás onze chamou Joanna, «que fosse saber se o carteiro passára».","ás dez e meia",None),
+ ("10:30","aventuras","— São dez e meia agora. — Sim, e não tenho dúvida de que é ela tocando a campainha.","dez e meia","\u201cIt is half-past ten now.\u201d \u201cYes, and I have no doubt that is her ring.\u201d"),
+ ("10:30","idiota","Numa bela manhã, por volta das dez e meia, Varvara Ardalionovna, ou seja, a sra. Ptítsina, que tinha saído para visitar uma amiga, voltou para casa num estado de considerável abatimento.","por volta das dez e meia","one fine morning at about half-past ten o'clock, Varvara Ardalionovna, otherwise Mrs. Ptitsin, who had been out to visit a friend, returned home in a state of considerable mental depression."),
+ ("10:30","volta","Eram então dez e meia. — Mas esse paquete não vai chegar! — exclamou ele, ao ouvir bater o relógio do porto.","dez e meia","Il était alors dix heures et demie. «Mais il n'arrivera pas, ce paquebot! s'écria-t-il en entendant sonner l'horloge du port."),
+ # noite
+ ("22:15","memorias_holmes","Eram dez e quinze quando ela fechou o livro, trancou as venezianas e se recolheu.","dez e quinze","It was quarter-past ten when she closed her book, fastened the shutters, and retired."),
+ ("22:20","lua","— Meus amigos — disse ele —, são dez e vinte. Às dez e quarenta e sete, Murchison vai lançar a faísca elétrica pelo fio ligado à carga da Columbiad.","são dez e vinte","«Mes amis, dit-il, il est dix heures vingt. A dix heures quarante-sept, Murchison lancera l'étincelle électrique sur le fil qui communique avec la charge de la Columbiad."),
+ ("22:30","perdicao","Ás dez horas e meia da noite d'aquelle dia, tres vultos convergiram para o local, raro frequentado, em que se abria a porta do quintal de Thadeu de Albuquerque.","Ás dez horas e meia da noite",None),
+ ("22:30","ateneu","Pelas dez e meia, o director, antes de sair para casa, veio vêr-nos.","Pelas dez e meia",None),
+ ("22:30","drood","São dez e meia no relógio da catedral quando ele sai de novo para o recinto; demora-se e olha em volta.","dez e meia no relógio da catedral","It is half-past ten by the Cathedral clock when he walks out into the Precincts again; he lingers and looks about him"),
+ ("22:42","lua","— Dez e quarenta e dois! — disse Nicholl. — Só faltam cinco minutos! — respondeu Barbicane.","Dez e quarenta e dois","--Dix heures quarante deux! dit Nicholl. --Plus que cinq minutes! répondit Barbicane."),
+ ("22:45","perdicao","Pouco depois ergueu-se, e sahiu da sala. Eram dez horas e tres quartos.","dez horas e tres quartos",None),
+ ("22:47","lua","— Meus amigos — disse ele —, são dez e vinte. Às dez e quarenta e sete, Murchison vai lançar a faísca elétrica pelo fio ligado à carga da Columbiad.","Às dez e quarenta e sete","«Mes amis, dit-il, il est dix heures vingt. A dix heures quarante-sept, Murchison lancera l'étincelle électrique sur le fil qui communique avec la charge de la Columbiad."),
+ ("23:20","pedra","Eram onze e vinte, pelo meu relógio, quando os preparativos terminaram.","onze e vinte","It was twenty minutes past eleven, by my watch, when the preparations were completed"),
+ ("23:20","mulher_branco","Eram então onze e vinte: tarde o bastante para o conde se livrar de mim com a desculpa de que estava na cama.","onze e vinte","It was then twenty minutes past eleven\u2014late enough to make it quite easy for the Count to get rid of me by the excuse that he was in bed."),
 ]
