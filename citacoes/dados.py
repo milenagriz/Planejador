@@ -1,0 +1,140 @@
+# Citações de horário em livros em domínio público.
+# (hora, texto exibido, trecho que mostra a hora, original para conferir no arquivo, livro-chave, tradução?)
+# Livros em português: texto na grafia da edição do Project Gutenberg.
+# Livros em inglês: tradução nossa; o original fica no campo "orig".
+
+OBRAS = {
+ "bras": ("Machado de Assis", "Memórias póstumas de Brás Cubas", 1881, "Memorias-Posthumas-de-Braz-Cubas_54829"),
+ "quincas": ("Machado de Assis", "Quincas Borba", 1891, "Quincas-Borba_55682"),
+ "casmurro": ("Machado de Assis", "Dom Casmurro", 1899, "Dom-Casmurro_55752"),
+ "esau": ("Machado de Assis", "Esaú e Jacó", 1904, "Esau-e-Jacob_56737"),
+ "aires": ("Machado de Assis", "Memorial de Aires", 1908, "Memorial-de-Ayres_55797"),
+ "semdata": ("Machado de Assis", "Histórias sem data", 1884, "Historias-sem-data_33056"),
+ "serras": ("Eça de Queirós", "A cidade e as serras", 1901, "A-Cidade-e-as-Serras_18220"),
+ "dracula": ("Bram Stoker", "Drácula", 1897, "Dracula_345"),
+ "dorian": ("Oscar Wilde", "O retrato de Dorian Gray", 1891, "The-Picture-of-Dorian-Gray_174"),
+ "carmilla": ("J. Sheridan Le Fanu", "Carmilla", 1872, "Carmilla_10007"),
+ "frank": ("Mary Shelley", "Frankenstein", 1818, "Frankenstein_84"),
+ "jekyll": ("Robert Louis Stevenson", "O médico e o monstro", 1886, "The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43"),
+ "carol": ("Charles Dickens", "Um conto de Natal", 1843, "A-Christmas-Carol_46"),
+ "alice": ("Lewis Carroll", "Alice no País das Maravilhas", 1865, "Alice-s-Adventures-in-Wonderland_11"),
+ "signo": ("Arthur Conan Doyle", "O signo dos quatro", 1890, "The-Sign-of-the-Four_2097"),
+ "baskerville": ("Arthur Conan Doyle", "O cão dos Baskerville", 1902, "The-Hound-of-the-Baskervilles_2852"),
+ "crime": ("Fiódor Dostoiévski", "Crime e castigo", 1866, "Crime-and-Punishment_2554"),
+ "fantasma": ("Gaston Leroux", "O fantasma da ópera", 1910, "The-Phantom-of-the-Opera_175"),
+}
+
+C = [
+ # 00h
+ ("00:00","dracula","Não sabe que esta noite, quando o relógio bater meia-noite, todas as coisas más do mundo terão pleno domínio?","quando o relógio bater meia-noite","Do you not know that to-night, when the clock strikes midnight, all the evil things in the world will have full sway?"),
+ ("00:00","dorian","Enquanto a meia-noite batia golpes de bronze no ar escuro, Dorian Gray, vestido com simplicidade e com um cachecol em volta do pescoço, saiu de casa em silêncio.","a meia-noite batia golpes de bronze","As midnight was striking bronze blows upon the dusky air, Dorian Gray, dressed commonly, and with a muffler wrapped round his throat, crept quietly out of his house."),
+ ("00:00","frank","Um ser que eu mesmo tinha formado e dotado de vida me encontrara à meia-noite entre os precipícios de uma montanha inacessível.","à meia-noite","A being whom I myself had formed, and endued with life, had met me at midnight among the precipices of an inaccessible mountain."),
+ ("00:00","aires","Antes de me despir quero escrever o que ouvi agora ha pouco (meia noite) á picante Cesaria.","meia noite",None),
+ ("00:10","dracula","Um pouco depois da meia-noite veio do mar um som estranho, e lá no alto o ar começou a trazer um ribombo estranho, fraco e oco.","Um pouco depois da meia-noite","A little after midnight came a strange sound from over the sea, and high overhead the air began to carry a strange, faint, hollow booming."),
+ ("00:20","jekyll","Ele andava depressa, caçado pelos próprios medos, falando sozinho, contando os minutos que ainda o separavam da meia-noite.","os minutos que ainda o separavam da meia-noite","He walked fast, hunted by his fears, chattering to himself, skulking through the less frequented thoroughfares, counting the minutes that still divided him from midnight."),
+ # 01h
+ ("01:00","aires","Cheguei cedo a caza, onze horas, e só perto de uma comecei a conciliar o somno.","perto de uma","Cheguei cedo a caza, onze horas, e só perto de uma comecei a conciliar o somno"),
+ ("01:30","casmurro","Amanheceu, quando cuidava não ser mais que uma ou duas horas.","uma ou duas horas",None),
+ # 02h
+ ("02:00","fantasma","E, às duas horas da manhã, ele entrou no corredor, atrás dos bastidores, que levava ao camarim de Christine Daaé.","às duas horas da manhã","and, at two o'clock in the morning, he turned down the passage, behind the scenes, that led to Christine Daae's dressing-room."),
+ ("02:30","dorian","Cheguei às duas e meia, se você quer saber a hora exata.","às duas e meia","I came in at half-past two, if you wish to know the exact time."),
+ # 03h
+ ("03:00","dorian","Bateram as três horas, e as quatro, e a meia hora soou o seu duplo carrilhão, mas Dorian Gray não se mexeu.","Bateram as três horas","Three o'clock struck, and four, and the half-hour rang its double chime, but Dorian Gray did not stir."),
+ # 04h
+ ("04:00","carmilla","Já passava das quatro horas, e preferi passar as horas de escuridão que restavam no quarto de Madame.","passava das quatro horas","It was past four o'clock, and I preferred passing the remaining hours of darkness in Madame's room."),
+ ("04:30","dorian","Bateram as três horas, e as quatro, e a meia hora soou o seu duplo carrilhão, mas Dorian Gray não se mexeu.","a meia hora soou o seu duplo carrilhão","Three o'clock struck, and four, and the half-hour rang its double chime, but Dorian Gray did not stir."),
+ # 05h
+ ("05:00","serras","Quando abri a janella, ás cinco horas, quasi gritei de puro gosto!","ás cinco horas",None),
+ ("05:30","esau","—O senhor tinha pressa, e eu accordei ás cinco e meia para servil-o.","ás cinco e meia",None),
+ ("05:40","esau","ás cinco horas e quarenta minutos estava de pé.","ás cinco horas e quarenta minutos",None),
+ ("05:43","semdata","—Como ia dizendo a Vossa Reverendissima, morri no dia vinte de março de 1860, ás cinco horas e quarenta e tres minutos da manhã.","ás cinco horas e quarenta e tres minutos da manhã",None),
+ # 06h
+ ("06:00","serras","Logo de manhã, ás seis horas, eu, no meu quarto, mexendo ainda regaladamente o meu corpo nos colchões de fresco folhelho, sentia os seus rijos sapatões pelo corredor.","ás seis horas","Logo de manhã, ás seis horas, eu, no meu quarto, mexendo ainda regaladamente o meu corpo nos colchões de fresco folhelho, sentia os seus rijos sapatões pelo corredor"),
+ ("06:00","dracula","Às seis horas Van Helsing veio me render.","Às seis horas","At six o'clock Van Helsing came to relieve me."),
+ # 07h
+ ("07:00","semdata","Jeremias recebeu os tres credores, entre sete e oito horas da manha.","entre sete e oito horas da manha",None),
+ ("07:30","esau","Chegou ás sete horas e meia, entrou, subiu ao terraço e olhou para o mar.","ás sete horas e meia",None),
+ # 08h
+ ("08:00","quincas","Rubião fitava a enseada, — eram oito horas da manhã.","eram oito horas da manhã",None),
+ ("08:00","serras","Desde as oito horas a campainha do telephone repicava por elle, com impaciencia, quasi com colera, como por um escravo tardio.","Desde as oito horas",None),
+ ("08:00","fantasma","Ao passo que na Ópera, às oito horas da manhã, não há ninguém, entende?","às oito horas da manhã","Whereas, at the Opera, at eight o'clock in the morning, there is no one about, do you see!"),
+ ("08:30","signo","Já era entre oito e nove horas, e eu sentia uma forte reação depois das emoções seguidas da noite.","entre oito e nove horas","It was between eight and nine o'clock now, and I was conscious of a strong reaction after the successive excitements of the night."),
+ # 09h
+ ("09:00","serras","No 202, todas as manhãs, ás nove horas, depois do meu chocolate e ainda em chinelas, penetrava no quarto de Jacintho.","ás nove horas",None),
+ ("09:00","dorian","Às nove horas da manhã seguinte, o criado entrou com uma xícara de chocolate numa bandeja e abriu as venezianas.","Às nove horas da manhã seguinte","At nine o'clock the next morning his servant came in with a cup of chocolate on a tray and opened the shutters."),
+ ("09:30","crime","Era uma intimação comum da delegacia do distrito para comparecer naquele mesmo dia, às nove e meia, ao escritório do comissário.","às nove e meia","It was an ordinary summons from the district police-station to appear that day at half-past nine at the office of the district superintendent."),
+ # 10h
+ ("10:00","serras","Depois do banho e do chocolate, ás dez horas, consolado e quentinho dentro do roupão de velludo, rompi pelo quarto do meu Principe, de braços abertos e sedentos.","ás dez horas","Depois do banho e do chocolate, ás dez horas, consolado e quentinho dentro do roupão de velludo, rompi pelo quarto do meu Principe, de braços abertos e sedentos"),
+ ("10:00","esau","A mãe veiu acordal-a, ás dez horas da manhã, chamando-lhe dorminhoca.","ás dez horas da manhã","A mãe veiu acordal-a, ás dez horas da manhã, chamando-lhe dorminhoca"),
+ ("10:00","dracula","Amaldiçoei a preguiça dos criados, que ficavam na cama a uma hora daquelas (já eram dez horas), e toquei e bati de novo, com mais impaciência.","já eram dez horas","I cursed the laziness of the servants that they should lie abed at such an hour--for it was now ten o'clock--and so rang and knocked again, but more impatiently"),
+ # 11h
+ ("11:00","casmurro","eu é que não escapei ao effeito da insinuação, e no domingo, ás onze horas, corri á rua dos Invalidos.","ás onze horas",None),
+ ("11:00","fantasma","Firmin Richard chegou ao escritório naquela manhã às onze horas.","às onze horas","Firmin Richard reached his office that morning at eleven o'clock."),
+ ("11:05","semdata","Quero morrer ao meio-dia, e passa de onze horas.","passa de onze horas",None),
+ ("11:30","aires","Tristão cumpriu a promessa, veiu almoçar commigo, eram onze horas e meia.","eram onze horas e meia",None),
+ ("11:30","dracula","Jonathan estará aqui às onze e meia, e você precisa vir almoçar conosco para vê-lo.","às onze e meia","Jonathan will be here at half-past eleven, and you must come to lunch with us and see him then"),
+ # 12h
+ ("12:00","aires","O cazamento foi ao meio-dia em ponto na matriz da Gloria, poucas pessoas, muita comoção.","ao meio-dia em ponto",None),
+ ("12:00","serras","Ao meio dia, um tam-tam argentino e melancholico ressoava, chamando ao almoço.","Ao meio dia",None),
+ ("12:00","bras","Ao meio dia, veiu o creado dizer-me que estava na sala uma senhora, coberta com um véo.","Ao meio dia",None),
+ ("12:00","semdata","E continuavam a ler, saltando pedaços e paginas, até que bateu meio-dia.","bateu meio-dia",None),
+ ("12:00","dracula","Por sorte os homens vieram correndo e chegaram bem a tempo, porque, à badalada do meio-dia, ele ficou tão violento que foi preciso toda a força deles para segurá-lo.","à badalada do meio-dia","Fortunately the men came at a run, and were just in time, for at the stroke of noon he became so violent that it took all their strength to hold him."),
+ ("12:00","carol","Não é possível que tenha acontecido alguma coisa ao sol, e isto é meio-dia!","isto é meio-dia","It isn't possible that anything has happened to the sun, and this is twelve at noon!"),
+ ("12:30","dorian","Já passava muito do meio-dia quando ele acordou.","passava muito do meio-dia","It was long past noon when he awoke."),
+ # 13h
+ ("13:00","aires","Á uma hora da tarde estavamos de volta ao Flamengo, e pouco depois almoçavamos.","Á uma hora da tarde",None),
+ ("13:00","carmilla","Ela costumava descer muito tarde, em geral não antes de uma hora; então tomava uma xícara de chocolate, mas não comia nada.","não antes de uma hora","She used to come down very late, generally not till one o'clock, she would then take a cup of chocolate, but eat nothing"),
+ ("13:30","alice","Uma e meia, hora do almoço!","Uma e meia","Half-past one, time for dinner!"),
+ # 14h
+ ("14:00","bras","Dito isto, expirei ás duas horas da tarde de uma sexta feira do mez de agosto de 1869, na minha bella chacara de Catumby.","ás duas horas da tarde",None),
+ ("14:00","esau","Só ás duas horas da tarde, quando Santos lhe entrou em casa, acreditou na queda do imperio.","ás duas horas da tarde",None),
+ ("14:00","fantasma","Ele teve a bondade de me dizer que eram duas horas da tarde.","duas horas da tarde","he was good enough to tell me that it was two o'clock in the afternoon."),
+ ("14:30","semdata","outro andava derretido por Sicrana, e ella por elle, tanto que eram certos na rua do Ouvidor ás quartas e sabbados, entre duas e tres horas.","entre duas e tres horas",None),
+ ("14:30","dracula","Eram duas e meia quando bateram à porta.","duas e meia","It was half-past two o'clock when the knock came."),
+ # 15h
+ ("15:00","semdata","Batiam tres horas da tarde.","tres horas da tarde",None),
+ ("15:00","signo","Às três horas da tarde a campainha tocou alto, ouviu-se uma voz autoritária no vestíbulo.","Às três horas da tarde","At three o'clock in the afternoon there was a loud peal at the bell, an authoritative voice in the hall"),
+ ("15:30","signo","São só três e meia.","três e meia","It is only half-past three."),
+ # 16h
+ ("16:00","semdata","Ao bater das quatro horas (era a hora do marido) nada de marido.","Ao bater das quatro horas",None),
+ ("16:00","bras","Tres semanas depois, indo á casa de Virgilia, — eram quatro horas da tarde, — achei-a triste e abatida.","eram quatro horas da tarde",None),
+ ("16:30","semdata","Nem ás quatro, nem ás quatro e meia.","ás quatro e meia",None),
+ # 17h
+ ("17:00","dorian","Estou quase sempre em casa às cinco horas.","às cinco horas","I am nearly always at home at five o'clock."),
+ ("17:00","aires","Assim os encontrei ha dias na rua de Ipiranga, eram cinco horas da tarde.","eram cinco horas da tarde",None),
+ ("17:30","semdata","Eram cinco horas e meia, quando o Galvão chegou.","Eram cinco horas e meia",None),
+ ("17:30","dracula","Hoje ele voltou e entrou na sala quase aos pulos, por volta das cinco e meia, e me enfiou na mão a Westminster Gazette da noite anterior.","por volta das cinco e meia","To-day he came back, and almost bounded into the room at about half-past five o'clock, and thrust last night's \"Westminster Gazette\" into my hand."),
+ ("17:45","dorian","Se você tivesse entrado ontem num certo momento, lá pelas cinco e meia, ou quinze para as seis, teria me encontrado em lágrimas.","quinze para as seis","If you had come in yesterday at a particular moment--about half-past five, perhaps, or a quarter to six--you would have found me in tears."),
+ # 18h
+ ("18:00","casmurro","morre-se muito bem ás seis ou sete horas da tarde.","ás seis ou sete horas da tarde",None),
+ ("18:00","dracula","Quando ele chegou eram quase seis horas, e o sol se punha cheio e quente, e a luz vermelha entrava pela janela e dava mais cor às faces pálidas.","quase seis horas","When he arrived it was nearly six o'clock, and the sun was setting full and warm, and the red light streamed in through the window and gave more colour to the pale cheeks."),
+ ("18:00","quincas","Davam seis horas, todos á mesa.","Davam seis horas",None),
+ ("18:00","dorian","Quando Lord Henry entrou, às seis horas, encontrou-o chorando como alguém cujo coração vai se partir.","às seis horas","When Lord Henry came in at six o'clock, he found him crying as one whose heart will break."),
+ # 19h
+ ("18:55","signo","Era uma noite de setembro, ainda não eram sete horas, mas o dia tinha sido triste, e uma névoa densa e garoenta pairava baixa sobre a grande cidade.","ainda não eram sete horas","It was a September evening, and not yet seven o'clock, but the day had been a dreary one, and a dense drizzly fog lay low upon the great city."),
+ ("19:00","dorian","Bem, uma noite, por volta das sete horas, resolvi sair em busca de alguma aventura.","por volta das sete horas","Well, one evening about seven o'clock, I determined to go out in search of some adventure."),
+ ("19:30","quincas","Eram sete horas e meia da noite, ou mais, perto de oito.","sete horas e meia da noite",None),
+ # 20h
+ ("20:00","semdata","De noite seriam oito horas, o Andrade veiu á minha casa, e esperou por mim.","seriam oito horas",None),
+ ("20:00","esau","Às oito horas parou um coupé á porta.","Às oito horas","Às oito horas parou um _coupé_ á porta"),
+ ("20:30","dorian","Lá pelas oito e meia passei por um teatrinho absurdo, com grandes bicos de gás flamejantes e cartazes berrantes.","oito e meia","About half-past eight I passed by an absurd little theatre, with great flaring gas-jets and gaudy play-bills."),
+ # 21h
+ ("21:00","quincas","Quando Sophia pôde arrancar-se de todo á janella, o relogio de baixo batia nove horas.","batia nove horas",None),
+ ("21:00","bras","Vaguei pelas ruas e recolhi-me ás nove horas.","ás nove horas",None),
+ ("21:00","dorian","Estou esperando por você na sua biblioteca desde as nove horas.","desde as nove horas","I have been waiting for you in your library ever since nine o'clock."),
+ ("21:30","baskerville","Ele me chamou às nove e meia na Trafalgar Square.","às nove e meia","He hailed me at half-past nine in Trafalgar Square."),
+ ("21:45","semdata","São nove horas e tres quartos.","nove horas e tres quartos","São nove horas e tres quartos"),
+ # 22h
+ ("22:00","quincas","a segunda é que, todas as noites, ás dez horas, fitasse o Cruzeiro, elle o fitaria tambem, e os pensamentos de ambos iriam achar-se alli juntos, intimos, entre Deus e os homens.","ás dez horas",None),
+ ("22:00","semdata","Foi o caso que, na vespera, perto das dez horas da noite, encontrara no Rocio uma dama vestida com simplicidade, vistosa de corpo, e muito embrulhada n'um chale grande.","perto das dez horas da noite",None),
+ ("22:00","dracula","Lá está o sino das dez horas tocando.","sino das dez horas","There is the ten o'clock bell ringing."),
+ ("22:30","semdata","Foi pelas dez horas e meia que a viuva ali appareceu.","dez horas e meia",None),
+ # 23h
+ ("23:00","bras","Ás onze horas estava arrependido de não ter ido ao theatro, consultei o relogio, quiz vestir-me, e saír.","Ás onze horas",None),
+ ("23:00","fantasma","Não me é permitido morrer antes das onze horas de amanhã à noite.","onze horas de amanhã à noite","I am not allowed to die until eleven o'clock to-morrow evening."),
+ ("23:00","dorian","Voltava para casa por volta das onze horas, vindo da casa de Lord Henry, onde tinha jantado, e ia envolto em peles grossas, porque a noite estava fria e enevoada.","por volta das onze horas","He was walking home about eleven o'clock from Lord Henry's, where he had been dining, and was wrapped in heavy furs, as the night was cold and foggy."),
+ ("23:30","semdata","Morreu hontem, dous de Janeiro de 1884, ás onze horas e trinta minutos da noite.","ás onze horas e trinta minutos da noite",None),
+ ("23:30","baskerville","Holmes, são onze e meia agora e eu vou voltar direto para o meu hotel.","onze e meia","Holmes, it’s half-past eleven now and I am going back right away to my hotel."),
+ ("23:45","dracula","Era exatamente um quarto para a meia-noite quando entramos no cemitério, pulando o muro baixo.","um quarto para a meia-noite","It was just a quarter before twelve o'clock when we got into the churchyard over the low wall."),
+ ("23:45","fantasma","O relógio da igreja tinha batido quinze para a meia-noite.","quinze para a meia-noite","The church-clock had struck a quarter to twelve"),
+]
