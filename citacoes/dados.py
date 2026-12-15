@@ -883,3 +883,44 @@ R += [
  ("19:56","p_borges_funes","Numa tarde de tempestade, perguntam a Ireneo Funes as horas; sem olhar o céu e sem parar, ele responde com exatidão: faltam quatro minutos para as oito.","faltam quatro minutos para as oito","❓"),
  ("23:00","p_calvino_viajante","Um homem avisa que mataram Jan e manda o narrador sumir com a mala e pegar o expresso das onze.","o expresso das onze","❓"),
 ]
+
+# Rodada 11 (14/12/2026): itens conferidos da tabela enviada pela Milena (veio do banco literature-clock).
+# Domínio público conferido no texto integral (GITenberg); obras protegidas só como resumo nosso.
+# Dorian Gray: a edição em livro (1891) diz "Ten minutes past two"; o "five minutes" da tabela é da versão de revista (1890).
+OBRAS.update({
+ "tres_homens": ("Jerome K. Jerome", "Três homens num barco", 1889, "Three-Men-in-a-Boat_308"),
+ "p_rushdie_filhos": ("Salman Rushdie", "Os filhos da meia-noite", 1981, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_mccarthy_estrada": ("Cormac McCarthy", "A estrada", 2006, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_foer_extremamente": ("Jonathan Safran Foer", "Extremamente alto & incrivelmente perto", 2005, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_finney_night_people": ("Jack Finney", "The Night People", 1977, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_franzen_liberdade": ("Jonathan Franzen", "Liberdade", 2010, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_burgess_laranja": ("Anthony Burgess", "Laranja mecânica", 1962, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_rowling_azkaban": ("J. K. Rowling", "Harry Potter e o prisioneiro de Azkaban", 1999, "obra protegida: só resumo (cena no banco literature-clock)"),
+ "p_eliot_gatos": ("T. S. Eliot", "Os gatos (Old Possum's Book of Practical Cats)", 1939, "obra protegida: só resumo (cena no banco literature-clock)"),
+})
+C += [
+ ("00:50","tres_homens","A arrumação terminou às 12.50; e Harris sentou-se no cesto grande e disse que esperava que nada aparecesse quebrado.","às 12.50","The packing was done at 12.50; and Harris sat on the big hamper, and said he hoped nothing would be found broken."),
+ ("03:00","tres_homens","George escutou, e um relógio da vizinhança fez-lhe logo a gentileza. — Mas só passou das três! — disse George, ofendido, quando ele acabou de bater.","só passou das três","George listened, and a neighbouring clock immediately obliged. “But it’s only gone three!” said George in an injured tone, when it had finished."),
+ ("23:45","tres_homens","Passamos por Skiplake quando o relógio batia o quarto para as doze; e então George disse, pensativo: — Por acaso você não lembra qual das ilhas era, lembra?","o quarto para as doze","We passed Skiplake as the clock was striking the quarter to twelve; and then George said, thoughtfully: “You don’t happen to remember which of the islands it was, do you?”"),
+ ("00:55","eyre","O relógio bateu onze. Olhei para Adèle, cuja cabeça se apoiava no meu ombro; os olhos dela pesavam, então a peguei no colo e a levei para a cama. Era perto de uma quando os cavalheiros e as damas se recolheram aos quartos.","perto de uma","The clock struck eleven. I looked at Adele, whose head leant against my shoulder; her eyes were waxing heavy, so I took her up in my arms and carried her off to bed. It was near one before the gentlemen and ladies sought their chambers."),
+ ("08:00","eyre","A sra. Rochester! Ela não existia: só nasceria amanhã, um pouco depois das oito horas a.m.; e eu esperaria ter certeza de que ela viera ao mundo com vida antes de lhe atribuir todos aqueles bens.","um pouco depois das oito horas a.m.","Mrs. Rochester! She did not exist: she would not be born till to-morrow, some time after eight o'clock a.m.; and I would wait to be assured she had come into the world alive before I assigned to her all that property."),
+ ("02:00","miseraveis","Então, quando duas horas da madrugada soavam no relógio da catedral, Jean Valjean acordou. O que o acordou foi a cama ser boa demais.","duas horas da madrugada","Donc, comme deux heures du matin sonnaient à l'horloge de la cathédrale, Jean Valjean se réveilla. Ce qui le réveilla, c'est que le lit était trop bon."),
+ ("02:00","karamazov","Por volta das duas horas, quando tudo estava quieto e até Fiódor Pávlovitch tinha ido deitar, Ivan se deitou, firmemente decidido a pegar logo no sono, porque se sentia terrivelmente exausto.","Por volta das duas horas","About two o’clock when everything was quiet, and even Fyodor Pavlovitch had gone to bed, Ivan had got into bed, firmly resolved to fall asleep at once, as he felt fearfully exhausted."),
+ ("02:10","dorian","— Duas e dez, senhor — respondeu o homem, olhando o relógio e piscando. — Duas e dez? Que horror de tarde! Você precisa me acordar às nove amanhã. Tenho um trabalho a fazer.","Duas e dez","\"Ten minutes past two, sir,\" answered the man, looking at the clock and blinking. \"Ten minutes past two? How horribly late! You must wake me at nine to-morrow. I have some work to do.\""),
+ ("23:45","oliver","Os relógios das igrejas bateram onze e três quartos quando duas figuras surgiram na Ponte de Londres.","onze e três quartos","The church clocks chimed three quarters past eleven, as two figures emerged on London Bridge."),
+]
+R += [
+ ("00:00","p_rushdie_filhos","O narrador conta que nasceu em Bombaim exatamente na badalada da meia-noite, no instante em que a Índia chegava à independência.","na badalada da meia-noite","❓"),
+ ("00:05","p_wallace_graca_infinita","Gately repara que a segurança, sempre tão escrupulosa com os caminhões às 0005h, não está em lugar nenhum.","às 0005h","❓"),
+ ("02:30","p_wallace_graca_infinita","Alguém conta que tentou tirá-la de lá por volta das 0230, e então veio um som horrível.","por volta das 0230","❓"),
+ ("01:17","p_mccarthy_estrada","Os relógios param à 1:17: um longo clarão e uma série de estrondos surdos; o homem se levanta e vai até a janela.","à 1:17","❓"),
+ ("01:22","p_foer_extremamente","O menino conta que era 1:22 quando encontraram o túmulo do pai.","1:22","❓"),
+ ("02:56","p_foer_extremamente","Eram 2:56 quando a pá bateu no caixão; todos ouviram o som e se entreolharam.","2:56","❓"),
+ ("02:15","p_finney_night_people","O despertador toca às duas e quinze; Lew o desliga, acende o abajur e se senta na beira da cama, lutando para manter os olhos abertos.","às duas e quinze","❓"),
+ ("02:17","p_franzen_liberdade","Duas e dezessete: ele se maravilha com a hora, a mais estranha que já viu, enquanto Lalitha se desculpa pela bagunça do quarto.","Duas e dezessete","❓"),
+ ("02:31","p_haddon_o_estranho_caso_do_ca","Christopher acorda com gente gritando no apartamento; são 2.31 a.m., e uma das vozes é a do pai.","2.31 a.m.","❓"),
+ ("23:32","p_haddon_o_estranho_caso_do_ca","Começa a chover, e Christopher, molhado, treme de frio; às 11.32 p.m. ouve vozes de gente passando na rua.","às 11.32 p.m.","❓"),
+ ("08:00","p_burgess_laranja","Alex acorda às oito em ponto, ainda moído da noite anterior, e decide não ir à escola.","às oito em ponto","❓"),
+ ("23:55","p_rowling_azkaban","Dumbledore vai trancar Harry e Hermione e consulta o relógio: cinco para a meia-noite; três voltas no vira-tempo devem bastar.","cinco para a meia-noite","❓"),
+ ("23:39","p_eliot_gatos","No poema do gato Skimbleshanks, corre um cochicho pela linha às 11.39: o trem noturno não pode partir enquanto não acharem o gato.","às 11.39","❓"),
+]
