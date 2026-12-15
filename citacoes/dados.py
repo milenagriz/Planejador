@@ -585,7 +585,7 @@ R += [
  ('21:33', 'p_christie_o_assassinato_de_ro', 'Uma personagem calcula ter chegado ao caramanchão por volta de vinte e sete para as dez, onde Ralph a esperava.', 'vinte e sete para as dez', '❓'),
  ('22:48', 'p_christie_o_sinal_no_ceu', 'O sr. Satterthwaite explica os trens de Waterloo: saem de hora em hora, aos quarenta e oito minutos, até as dez e quarenta e oito.', 'dez e quarenta e oito', '❓'),
  ('22:54', 'p_koontz_velocity', 'Às dez e cinquenta e quatro no Colorado, o protagonista resolve telefonar mesmo assim, apostando que a hora dará urgência à ligação.', 'Às dez e cinquenta e quatro', '❓'),
- ('23:57', 'p_mccarthy_onde_os_velhos_nao_', 'Wells diz a hora, onze e cinquenta e sete, e acha que ainda lhe restam três minutos pelo calendário da velha.', 'onze e cinquenta e sete', '❓'),
+ ('23:57', 'p_mccarthy_onde_os_velhos_nao_', 'Chigurh diz a hora a Wells: onze e cinquenta e sete. Pelo calendário da velha, ainda faltam três minutos.', 'onze e cinquenta e sete', '❓'),
  ('23:59', 'p_mccarthy_onde_os_velhos_nao_', 'Chigurh recolhe a cápsula do tapete, guarda no bolso e olha o relógio: falta um minuto para o novo dia.', 'falta um minuto para o novo dia', '❓'),
 ]
 OBRAS['copperfield'] = ("Charles Dickens", "David Copperfield", 1850, "David-Copperfield_766")
